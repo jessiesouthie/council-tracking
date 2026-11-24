@@ -1,23 +1,9 @@
 {
-  "generated_at": "2026-11-16T22:07:22Z",
+  "generated_at": "2026-11-24T00:01:04Z",
   "source": "Eagle Mountain CivicClerk portal",
   "timezone": "America/Denver",
   "bodies": {
     "city-council": [
-      {
-        "id": 731,
-        "title": "City Council Meeting",
-        "date": "2026-11-17",
-        "start": "16:00",
-        "start_label": "4:00 PM",
-        "location": "Eagle Mountain City Council Chambers, 1650 E Stagecoach Run",
-        "url": "https://eaglemountainut.portal.civicclerk.com/event/731/overview",
-        "agenda_posted": false,
-        "agenda_posted_on": "",
-        "agenda_url": "",
-        "sessions": [],
-        "agenda": []
-      },
       {
         "id": 719,
         "title": "City Council Meeting",
@@ -26,20 +12,6 @@
         "start_label": "4:00 PM",
         "location": "Eagle Mountain City Council Chambers, 1650 E Stagecoach Run",
         "url": "https://eaglemountainut.portal.civicclerk.com/event/719/overview",
-        "agenda_posted": false,
-        "agenda_posted_on": "",
-        "agenda_url": "",
-        "sessions": [],
-        "agenda": []
-      },
-      {
-        "id": 761,
-        "title": "City Council Meeting- Special Meeting",
-        "date": "2026-12-01",
-        "start": "17:00",
-        "start_label": "5:00 PM",
-        "location": "Eagle Mountain City Council Chambers, 1650 E Stagecoach Run",
-        "url": "https://eaglemountainut.portal.civicclerk.com/event/761/overview",
         "agenda_posted": false,
         "agenda_posted_on": "",
         "agenda_url": "",
@@ -87,6 +59,34 @@
         "agenda_url": "",
         "sessions": [],
         "agenda": []
+      },
+      {
+        "id": 733,
+        "title": "City Council Meeting",
+        "date": "2027-01-19",
+        "start": "16:00",
+        "start_label": "4:00 PM",
+        "location": "Eagle Mountain City Council Chambers, 1650 E Stagecoach Run",
+        "url": "https://eaglemountainut.portal.civicclerk.com/event/733/overview",
+        "agenda_posted": false,
+        "agenda_posted_on": "",
+        "agenda_url": "",
+        "sessions": [],
+        "agenda": []
+      },
+      {
+        "id": 721,
+        "title": "City Council Meeting",
+        "date": "2027-02-02",
+        "start": "16:00",
+        "start_label": "4:00 PM",
+        "location": "Eagle Mountain City Council Chambers, 1650 E Stagecoach Run",
+        "url": "https://eaglemountainut.portal.civicclerk.com/event/721/overview",
+        "agenda_posted": false,
+        "agenda_posted_on": "",
+        "agenda_url": "",
+        "sessions": [],
+        "agenda": []
       }
     ],
     "planning-commission": [
@@ -98,20 +98,6 @@
         "start_label": "5:30 PM",
         "location": "Eagle Mountain City Council Chambers, 1650 E Stagecoach Run",
         "url": "https://eaglemountainut.portal.civicclerk.com/event/681/overview",
-        "agenda_posted": false,
-        "agenda_posted_on": "",
-        "agenda_url": "",
-        "sessions": [],
-        "agenda": []
-      },
-      {
-        "id": 694,
-        "title": "Planning Commission Meeting",
-        "date": "2026-12-22",
-        "start": "17:30",
-        "start_label": "5:30 PM",
-        "location": "Eagle Mountain City Council Chambers, 1650 E Stagecoach Run",
-        "url": "https://eaglemountainut.portal.civicclerk.com/event/694/overview",
         "agenda_posted": false,
         "agenda_posted_on": "",
         "agenda_url": "",
@@ -145,77 +131,6 @@
         "agenda_url": "",
         "sessions": [],
         "agenda": []
-      }
-    ],
-    "redevelopment-agency-board": [
-      {
-        "id": 776,
-        "title": "Redevelopment Agency Board Meeting",
-        "date": "2026-11-17",
-        "start": "20:00",
-        "start_label": "8:00 PM",
-        "location": "Eagle Mountain City Council Chambers, 1650 E Stagecoach Run",
-        "url": "https://eaglemountainut.portal.civicclerk.com/event/776/overview",
-        "agenda_posted": true,
-        "agenda_posted_on": "2026-11-12",
-        "agenda_url": "https://eaglemountainut.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3043,plainText=false)",
-        "sessions": [],
-        "agenda": [
-          {
-            "number": "1",
-            "title": "CALL TO ORDER",
-            "note": "",
-            "session": null,
-            "group": null,
-            "items": [],
-            "procedural": true
-          },
-          {
-            "number": "2",
-            "title": "MINUTES",
-            "note": "",
-            "session": null,
-            "group": null,
-            "items": [
-              {
-                "number": "2.A",
-                "kind": "",
-                "title": "August 18, 2026 Minutes - Regular Redevelopment Agency Board Meeting",
-                "time": "",
-                "background": "",
-                "plain": ""
-              }
-            ],
-            "procedural": true
-          },
-          {
-            "number": "3",
-            "title": "RESOLUTIONS",
-            "note": "",
-            "session": null,
-            "group": null,
-            "items": [
-              {
-                "number": "3.A",
-                "kind": "RESOLUTION",
-                "title": "A Resolution Of The Board Of Directors (The “Board”) Of The Redevelopment Agency Of Eagle Mountain City, Utah (The “Agency”), Ratifying The Use Of A Preliminary Official Statement And Authorizing An Official Statement In Connection With The Issuance And Sale Of The Agency’s Sales Tax And Tax Increment Revenue Bonds, Series 2026; And Authorizing The Taking Of All Other Actions Necessary To The Consummation Of The Transactions Contemplated By This Resolution; And Related Matters",
-                "time": "",
-                "background": "",
-                "plain": ""
-              }
-            ],
-            "procedural": false
-          },
-          {
-            "number": "4",
-            "title": "ADJOURNMENT",
-            "note": "",
-            "session": null,
-            "group": null,
-            "items": [],
-            "procedural": true
-          }
-        ]
       }
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-16T22:07:52Z",
+  "generated_at": "2026-11-24T00:01:32Z",
   "source": "Eagle Mountain CivicClerk portal",
   "timezone": "America/Denver",
   "bodies": {
@@ -2044,6 +2044,75 @@
       }
     ],
     "redevelopment-agency-board": [
+      {
+        "id": 776,
+        "title": "Redevelopment Agency Board Meeting",
+        "date": "2026-11-17",
+        "start": "20:00",
+        "start_label": "8:00 PM",
+        "location": "Eagle Mountain City Council Chambers, 1650 E Stagecoach Run",
+        "url": "https://eaglemountainut.portal.civicclerk.com/event/776/overview",
+        "agenda_url": "https://eaglemountainut.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3043,plainText=false)",
+        "recording_url": "https://eaglemountainut.portal.civicclerk.com/event/776/media",
+        "agenda_posted_on": "2026-11-12",
+        "sessions": [],
+        "agenda": [
+          {
+            "number": "1",
+            "title": "CALL TO ORDER",
+            "note": "",
+            "session": null,
+            "group": null,
+            "items": [],
+            "procedural": true
+          },
+          {
+            "number": "2",
+            "title": "MINUTES",
+            "note": "",
+            "session": null,
+            "group": null,
+            "items": [
+              {
+                "number": "2.A",
+                "kind": "",
+                "title": "August 18, 2026 Minutes - Regular Redevelopment Agency Board Meeting",
+                "time": "",
+                "background": "",
+                "plain": ""
+              }
+            ],
+            "procedural": true
+          },
+          {
+            "number": "3",
+            "title": "RESOLUTIONS",
+            "note": "",
+            "session": null,
+            "group": null,
+            "items": [
+              {
+                "number": "3.A",
+                "kind": "RESOLUTION",
+                "title": "A Resolution Of The Board Of Directors (The \u201cBoard\u201d) Of The Redevelopment Agency Of Eagle Mountain City, Utah (The \u201cAgency\u201d), Ratifying The Use Of A Preliminary Official Statement And Authorizing An Official Statement In Connection With The Issuance And Sale Of The Agency\u2019s Sales Tax And Tax Increment Revenue Bonds, Series 2026; And Authorizing The Taking Of All Other Actions Necessary To The Consummation Of The Transactions Contemplated By This Resolution; And Related Matters",
+                "time": "",
+                "background": "",
+                "plain": ""
+              }
+            ],
+            "procedural": false
+          },
+          {
+            "number": "4",
+            "title": "ADJOURNMENT",
+            "note": "",
+            "session": null,
+            "group": null,
+            "items": [],
+            "procedural": true
+          }
+        ]
+      },
       {
         "id": 668,
         "title": "Redevelopment Agency Board Meeting",
