@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-24T00:01:04Z",
+  "generated_at": "2026-12-01T01:50:10Z",
   "source": "Eagle Mountain CivicClerk portal",
   "timezone": "America/Denver",
   "bodies": {
@@ -12,11 +12,367 @@
         "start_label": "4:00 PM",
         "location": "Eagle Mountain City Council Chambers, 1650 E Stagecoach Run",
         "url": "https://eaglemountainut.portal.civicclerk.com/event/719/overview",
-        "agenda_posted": false,
-        "agenda_posted_on": "",
-        "agenda_url": "",
-        "sessions": [],
-        "agenda": []
+        "agenda_posted": true,
+        "agenda_posted_on": "2026-11-25",
+        "agenda_url": "https://eaglemountainut.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3061,plainText=false)",
+        "sessions": [
+          {
+            "start": "16:00",
+            "start_label": "4:00 PM",
+            "label": "Work Session",
+            "public_comment": false
+          },
+          {
+            "start": "19:00",
+            "start_label": "7:00 PM",
+            "label": "Policy Session",
+            "public_comment": true
+          }
+        ],
+        "agenda": [
+          {
+            "number": "1",
+            "title": "DISCUSSION AND INFORMATION ITEMS",
+            "note": "This is an opportunity to provide information to the City Council. These items are for information only and do not require action by the City Council.",
+            "session": "16:00",
+            "group": null,
+            "items": [
+              {
+                "number": "1.A",
+                "kind": "DISCUSSION",
+                "title": "Civic Center Concept Design Exploration",
+                "time": "45 minutes",
+                "background": "",
+                "plain": ""
+              },
+              {
+                "number": "1.B",
+                "kind": "DISCUSSION",
+                "title": "Proposed Sewer Rate Changes",
+                "time": "15 minutes",
+                "background": "",
+                "plain": ""
+              },
+              {
+                "number": "1.C",
+                "kind": "DISCUSSION",
+                "title": "RAP Proposed Process",
+                "time": "20 minutes",
+                "background": "",
+                "plain": ""
+              },
+              {
+                "number": "1.D",
+                "kind": "DISCUSSION",
+                "title": "Resident Survey Results Presented by OnPoint Insights",
+                "time": "30 minutes",
+                "background": "",
+                "plain": ""
+              }
+            ],
+            "procedural": false
+          },
+          {
+            "number": "2",
+            "title": "CITY MANAGER INFORMATION ITEMS",
+            "note": "This is an opportunity for the City Manager to provide information to the City Council.",
+            "session": "16:00",
+            "group": null,
+            "items": [],
+            "procedural": true
+          },
+          {
+            "number": "3",
+            "title": "AGENDA REVIEW",
+            "note": "The City Council will review items on the Consent Agenda and Policy Session Agenda.",
+            "session": "16:00",
+            "group": null,
+            "items": [],
+            "procedural": true
+          },
+          {
+            "number": "4",
+            "title": "ADJOURN TO A CLOSED SESSION",
+            "note": "The City Council will adjourn into a Closed Session for the purpose of discussion of pending or reasonably imminent litigation; the character, professional competence, or physical or mental health of an individual; the purchase, lease, sale, or exchange of real property; a proposed development agreement, project proposal, or financing proposal related to the development of land owned by the state or a political subdivision; and/or the deployment of security personnel, devices, or systems, pursuant to Section 52-4-205(1) of the Utah Code, Annotated.",
+            "session": "16:00",
+            "group": null,
+            "items": [],
+            "procedural": true
+          },
+          {
+            "number": "5",
+            "title": "CALL TO ORDER",
+            "note": "",
+            "session": "19:00",
+            "group": null,
+            "items": [],
+            "procedural": true
+          },
+          {
+            "number": "6",
+            "title": "PLEDGE OF ALLEGIANCE",
+            "note": "",
+            "session": "19:00",
+            "group": null,
+            "items": [],
+            "procedural": true
+          },
+          {
+            "number": "7",
+            "title": "INFORMATION ITEMS/UPCOMING EVENTS",
+            "note": "",
+            "session": "19:00",
+            "group": null,
+            "items": [],
+            "procedural": false
+          },
+          {
+            "number": "8",
+            "title": "RECOGNITION/CERTIFICATION",
+            "note": "",
+            "session": "19:00",
+            "group": null,
+            "items": [
+              {
+                "number": "8.A",
+                "kind": "RECOGNITION",
+                "title": "JustServe Community Recognition",
+                "time": "",
+                "background": "",
+                "plain": ""
+              },
+              {
+                "number": "8.B",
+                "kind": "RECOGNITION",
+                "title": "EM30 Treasure Hunt Winners",
+                "time": "",
+                "background": "",
+                "plain": ""
+              }
+            ],
+            "procedural": false
+          },
+          {
+            "number": "9",
+            "title": "PUBLIC COMMENTS",
+            "note": "Time has been set aside for the public to express their ideas, concerns, and comments. (Please limit your comments to three minutes each.)",
+            "session": "19:00",
+            "group": null,
+            "items": [],
+            "procedural": false
+          },
+          {
+            "number": "10",
+            "title": "CITY COUNCIL/MAYOR ITEMS",
+            "note": "Time has been set aside for the City Council and Mayor to make comments.",
+            "session": "19:00",
+            "group": null,
+            "items": [],
+            "procedural": true
+          },
+          {
+            "number": "11",
+            "title": "BOND RELEASES",
+            "note": "",
+            "session": "19:00",
+            "group": "Consent Agenda",
+            "items": [
+              {
+                "number": "11.A",
+                "kind": "",
+                "title": "Rose Ranch Plat B - Into Warranty",
+                "time": "",
+                "background": "",
+                "plain": ""
+              },
+              {
+                "number": "11.B",
+                "kind": "",
+                "title": "Parkway Fields Phase G, Plat 1 - Out of Warranty",
+                "time": "",
+                "background": "",
+                "plain": ""
+              }
+            ],
+            "procedural": false
+          },
+          {
+            "number": "12",
+            "title": "CHANGE ORDERS",
+            "note": "",
+            "session": "19:00",
+            "group": "Consent Agenda",
+            "items": [
+              {
+                "number": "12.A",
+                "kind": "CHANGE ORDER",
+                "title": "Silverlake & Woodhaven Turn Lanes - CO #2",
+                "time": "",
+                "background": "",
+                "plain": ""
+              }
+            ],
+            "procedural": false
+          },
+          {
+            "number": "13",
+            "title": "MINUTES",
+            "note": "",
+            "session": "19:00",
+            "group": "Consent Agenda",
+            "items": [
+              {
+                "number": "13.A",
+                "kind": "",
+                "title": "November 10, 2026 Minutes - Projects Planning Session",
+                "time": "",
+                "background": "",
+                "plain": ""
+              },
+              {
+                "number": "13.B",
+                "kind": "",
+                "title": "November 17, 2026 Minutes - Regular City Council Meeting",
+                "time": "",
+                "background": "",
+                "plain": ""
+              }
+            ],
+            "procedural": true
+          },
+          {
+            "number": "14",
+            "title": "RESOLUTIONS",
+            "note": "",
+            "session": "19:00",
+            "group": "Consent Agenda",
+            "items": [
+              {
+                "number": "14.A",
+                "kind": "RESOLUTION",
+                "title": "A Resolution of Eagle Mountain City, Utah, Approving the 2027 City Council Meeting Schedule",
+                "time": "",
+                "background": "",
+                "plain": ""
+              },
+              {
+                "number": "14.B",
+                "kind": "RESOLUTION",
+                "title": "A Resolution of Eagle Mountain City, Utah, Approving the Design and Construction of the Digital Display Sign at Cory B. Wride Memorial Park",
+                "time": "",
+                "background": "",
+                "plain": ""
+              },
+              {
+                "number": "14.C",
+                "kind": "RESOLUTION",
+                "title": "A Resolution of Eagle Mountain City, Utah Approving the First Amendment to Reimbursement Agreement for Monte Vista Ranch (Sewer Trunk Line and Related Improvements)",
+                "time": "",
+                "background": "",
+                "plain": ""
+              }
+            ],
+            "procedural": false
+          },
+          {
+            "number": "15",
+            "title": "RANCH HOUSE STORAGE REZONE",
+            "note": "",
+            "session": "19:00",
+            "group": "Scheduled Items",
+            "items": [
+              {
+                "number": "15.A",
+                "kind": "ORDINANCE/PUBLIC HEARING",
+                "title": "An Ordinance of Eagle Mountain City, Utah, Amending the Official Zoning Map and Future Land Use Map to Commercial Storage and Business Park/Light Industrial",
+                "time": "",
+                "background": "(Presented by Planner, Mickie Mills) The Eagle Mountain City Council will conduct public hearings for proposed Future Land Use Map and Zoning Map amendments. This property is located on Pole Canyon Blvd. between N 0 St. and N. Virtual Dr., parcel number 59:055:0026. Approximately 10 acres of land are included in this proposal.",
+                "plain": ""
+              },
+              {
+                "number": "15.B",
+                "kind": "ORDINANCE/PUBLIC HEARING",
+                "title": "An Ordinance of Eagle Mountain City, Utah Approving a Development Agreement with Ranch House Storage LLC",
+                "time": "",
+                "background": "(Presented by City Attorney, Marcus Draper) Ranch House Storage LLC has filed for a zone change from Agricultural to Commercial Storage. This Development Agreement is related to that rezone application. The Agreement governs the phasing, setbacks, uses, design standards, and potential upsizing. Specifically, the Agreement reduces setbacks as allowed by code, specifies the design standards to be used in the project, and allows vehicle storage as an additional use. It also indicates that upsizing is being contemplated for this project and will be reimbursed.",
+                "plain": ""
+              }
+            ],
+            "procedural": false
+          },
+          {
+            "number": "16",
+            "title": "ORDINANCES/PUBLIC HEARINGS",
+            "note": "",
+            "session": "19:00",
+            "group": "Scheduled Items",
+            "items": [
+              {
+                "number": "16.A",
+                "kind": "ORDINANCE/PUBLIC HEARING",
+                "title": "An Ordinance of Eagle Mountain City, Utah, Amending the Eagle Mountain Municipal Code Chapter 17.20 Agricultural Zone",
+                "time": "",
+                "background": "(Presented by Community Development Director, Brandon Larsen) The proposed code amends Eagle Mountain Municipal Code to make public and private utilities, including electrical transmission lines, either a special or permitted use in the Agricultural Zone. The Public Hearing, opened on November 17, 2026, was continued to this meeting and remains open.",
+                "plain": ""
+              }
+            ],
+            "procedural": false
+          },
+          {
+            "number": "17",
+            "title": "LEGISLATIVE ITEMS",
+            "note": "",
+            "session": "19:00",
+            "group": "Scheduled Items",
+            "items": [
+              {
+                "number": "17.A",
+                "kind": "UPDATE",
+                "title": "Legislative Priorities List",
+                "time": "",
+                "background": "",
+                "plain": "The council will receive an update on its list of legislative priorities."
+              }
+            ],
+            "procedural": false
+          },
+          {
+            "number": "18",
+            "title": "CITY COUNCIL/MAYOR'S BUSINESS AND LIAISON REPORTS",
+            "note": "This time is set aside for the City Council's and Mayor's comments on City business, and for Councilmembers to report on the boards they are assigned to as liaisons to the City Council.",
+            "session": "19:00",
+            "group": "Scheduled Items",
+            "items": [],
+            "procedural": true
+          },
+          {
+            "number": "19",
+            "title": "COMMUNICATION ITEMS",
+            "note": "",
+            "session": "19:00",
+            "group": "Scheduled Items",
+            "items": [
+              {
+                "number": "19.A",
+                "kind": "",
+                "title": "Monthly Budget Report - October 2026",
+                "time": "",
+                "background": "",
+                "plain": ""
+              }
+            ],
+            "procedural": true
+          },
+          {
+            "number": "20",
+            "title": "ADJOURNMENT",
+            "note": "",
+            "session": "19:00",
+            "group": "Scheduled Items",
+            "items": [],
+            "procedural": true
+          }
+        ]
       },
       {
         "id": 732,
