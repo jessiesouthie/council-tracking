@@ -119,6 +119,22 @@
       .sw-ch-key span { display: inline-block; width: 12px; height: 12px; border-radius: 3px; vertical-align: -1px; margin: 0 4px 0 10px; }
       .sw-ch-key span:first-child { margin-left: 0; }
       .k-oth { background: var(--line); }
+      .sw-fold > summary { list-style: none; cursor: pointer; display: grid; grid-template-columns: 1fr auto; column-gap: 12px; align-items: center; min-height: 44px; }
+      .sw-fold > summary::-webkit-details-marker { display: none; }
+      .sw-fold > summary::after { content: ""; grid-column: 2; grid-row: 1 / span 2; width: 10px; height: 10px; margin-right: 6px; border-right: 2.5px solid var(--blue); border-bottom: 2.5px solid var(--blue); transform: rotate(45deg); transition: transform .15s; }
+      .sw-fold[open] > summary::after { transform: rotate(-135deg); }
+      .sw-fold > summary h2 { grid-column: 1; margin: 0; font-size: clamp(1.375rem, 4.5vw, 1.625rem); font-weight: 800; letter-spacing: -0.015em; }
+      .sw-fold > summary h2::before { content: ""; display: inline-block; vertical-align: -0.12em; width: 4px; height: 1em; margin-right: 10px; border-radius: var(--r-xs); background: var(--blue); }
+      .sw-fold > summary:hover h2 { color: var(--blue); }
+      .sw-hint { grid-column: 1; font-size: var(--fs-sm); color: var(--muted); margin-top: 4px; }
+      .sw-fold[open] .sw-hint { display: none; }
+      .sw-in { display: flex; flex-direction: column; gap: 12px; margin-top: 14px; }
+      .sw-in > p { font-size: var(--fs-md); margin: 0; }
+      .sw-in > p.v2-src, .sw-in > p.sw-note { font-size: var(--fs-sm); }
+      .sw-in > ul, .sw-in > ol { margin: 0; padding-left: 22px; font-size: var(--fs-md); }
+      .sw-in > ul li, .sw-in > ol li { margin-bottom: 10px; }
+      .sw-in h3 { font-size: var(--fs-md); font-weight: 700; margin: 10px 0 0; }
+      @media print { .sw-fold > .sw-in { display: flex !important; } }
       @media (max-width: 640px) {
         .sw-cards { grid-template-columns: 1fr; }
         .sw-chart li { grid-template-columns: 1fr 4.5rem; }
@@ -161,15 +177,15 @@
         <p class="v2-toc-lab">On this page</p>
         <ul>
         <li><a href="#now">How much will my sewer bill increase?</a></li>
-        <li><a href="#workshop">Why does the city need more sewer revenue?</a></li>
-        <li><a href="#said">Where do our elected officials stand?</a></li>
-        <li><a href="#next">When will a decision be made?</a></li>
-        <li><a href="#faq">Common questions</a></li>
-        <li><a href="#caveats">What to know when comparing sewer rates</a></li>
         <li><a href="#utah">How do our rates compare to neighboring cities?</a></li>
         <li><a href="#ownplant">What do cities with their own plants charge?</a></li>
         <li><a href="#saltlake">Sewer rates in Salt Lake County</a></li>
         <li><a href="#davis">Sewer rates in Davis County</a></li>
+        <li><a href="#caveats">What to know when comparing sewer rates</a></li>
+        <li><a href="#workshop">Why does the city need more sewer revenue?</a></li>
+        <li><a href="#said">Where do our elected officials stand?</a></li>
+        <li><a href="#next">When will a decision be made?</a></li>
+        <li><a href="#faq">Common questions</a></li>
         <li><a href="#bill">How is my sewer bill calculated?</a></li>
         <li><a href="#plant">Where does our wastewater go?</a></li>
         <li><a href="#tssd">How have sewer treatment costs changed?</a></li>
@@ -243,179 +259,6 @@
       </section>
 
       <!-- ================================================================ -->
-      <section id="workshop" aria-labelledby="workshop-h">
-        <h2 id="workshop-h">Why does the city need more sewer revenue?</h2>
-        <p>
-          In 2026 the city borrowed $230 million for water and sewer projects by selling bonds. About
-          $207 million of that is for sewer, mainly expanding the city&rsquo;s wastewater treatment plant to
-          handle 6 million gallons a day and building the East Trunk Line, a main sewer pipeline. The plant
-          handles 2.4 million gallons a day and already averages 1.9 million; the city&rsquo;s engineers
-          wrote that it &ldquo;is nearly at capacity for solids&rdquo; (<a href="#plant">more on the plant</a>).
-          Richard Lory, a management analyst in the finance department, presented the rate options.
-        </p>
-        <p>
-          When the city borrowed the money, it agreed to keep a cushion above its loan payments. After
-          paying to run the system, the utility should take in $1.25 for every $1 it owes bondholders that
-          year (in the bond documents, a <strong>debt service coverage ratio</strong> of 1.25, set by the
-          <strong>bond covenant</strong>). Staff aimed lower for the sewer fund on its own, $1.00 for every
-          $1, and pledged water revenue as backup for the rest. To reach even that, staff counted
-          <strong>impact fees</strong>, the one-time fees new construction pays toward new infrastructure,
-          as revenue. Lory called that a concession because those fees depend on growth. Even with those
-          choices, staff said the sewer fund needs about <strong>$5.5 million more a year</strong>.
-        </p>
-        
-        
-        <p>
-          Staff also proposed changing how businesses are billed. Businesses would keep the same base
-          charge by meter size but pay usage on each month&rsquo;s actual gallons instead of a winter
-          average. Industrial users now pay $41.62 a month for each typical home&rsquo;s worth of sewer use
-          (an <strong>equivalent residential unit</strong>, or ERU); they would move to the same system as
-          other businesses. Lory said the change matches how other cities bill businesses and moves more of
-          the cost off homes. Staff did not say how much more businesses would pay. Homes stay on the
-          winter average.
-        </p>
-        <p>
-          Administrative Services Director Kimberly Ruesch told the council an earlier draft had a third
-          increase, in the budget year that starts July 2028. It would have built up money for future
-          repairs and equipment replacement and met the full $1.25 cushion from sewer revenue alone. Staff
-          dropped it to make the plan less aggressive. She said the sewer fund holds its required six months
-          of reserves, and projects under way are spending anything above that, so the proposal
-          &ldquo;would be the least aggressive that we could go.&rdquo; She said the city plans a fuller rate
-          study with an outside consultant, covering fees for pumping stations (lift stations) and what
-          industrial users pay for the wastewater they send and for cleaning it before it reaches the sewer
-          (industrial discharge and pretreatment).
-        </p>
-        <p class="v2-src">
-          Source: city council work session, December 1, 2026, item 1.B
-          (<a href="meetings/2026-12-01-city-council-719.html">meeting summary and transcript</a>),
-          <a href="https://eaglemountainut.portal.civicclerk.com/event/719/media" rel="noopener">recording</a>
-          at 1:07&ndash;1:23; the staff report in the
-          <a href="https://eaglemountainut.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3062,plainText=false)" rel="noopener">agenda packet</a>
-          has the background only, and no attachments.
-        </p>
-      </section>
-
-      <!-- ================================================================ -->
-      <section id="said" aria-labelledby="said-h">
-        <h2 id="said-h">Where do our elected officials stand?</h2>
-        <p>
-          Mayor Jared Gray joined remotely and handed the lead to Mayor Pro Tem Melissa Clark. Members
-          split between doing it at once and phasing it in, and two raised using other city money to soften it.
-        </p>
-        <ul class="sw-who">
-          <li><strong>Melissa Clark</strong> (1:15, 1:27&ndash;1:31) wanted the increase spread over more
-            years than either option, saying residents have been &ldquo;hit really hard&rdquo; by the
-            economy and the tax increase. She asked for a public open house on sewer rates, like those held
-            on aviation and energy, and asked whether &ldquo;utility sale funds&rdquo; or other revenue
-            could soften the increase. &ldquo;We have families in our community that are putting groceries
-            on credit cards right now,&rdquo; she said.</li>
-          <li><strong>Craig Whiting</strong> (1:17, 1:29) asked whether the bond covenant leaves the council
-            any choice. Later he backed Clark&rsquo;s idea of using utility funds while the city waits for
-            revenue from Meta and other new sources: &ldquo;Maybe we can be creative in using the utility
-            funds and softening the challenge we&rsquo;ve got monetarily right now.&rdquo;</li>
-          <li><strong>Brett Wright</strong> (1:23&ndash;1:26) supported billing businesses on actual use and
-            favored one increase, saying the treatment plant had &ldquo;probably been postponed too long
-            already&rdquo; and that phasing costs more: &ldquo;For me it makes sense to just rip the
-            Band-Aid off.&rdquo;</li>
-          <li><strong>Zac Huish</strong> (1:26) favored phasing it over two steps, citing last
-            year&rsquo;s water increase and this year&rsquo;s property tax increase: &ldquo;If we have the
-            option to stretch it out over 2 years, that gives families time to absorb those costs.&rdquo;</li>
-          <li><strong>Rich Wood</strong> was invited to speak first; the recording has no comment from him on this item.</li>
-        </ul>
-        <p>
-          On the funds question, Ruesch said the covenant allows a one-time payment from another source
-          but caps it at what she recalled as about 10 to 15% of the total. Wright answered that a one-time
-          payment still leaves the fund unbalanced.
-        </p>
-        <p class="v2-src">
-          Source: December 1, 2026 recording, times as given. Speakers were identified from the chair&rsquo;s
-          name-calls in the recording; quotations are from a machine transcript checked against it.
-        </p>
-      </section>
-
-      <!-- ================================================================ -->
-      <section id="next" aria-labelledby="next-h">
-        <h2 id="next-h">When will a decision be made?</h2>
-        <ul>
-          <li>No date has been set for a vote. Lory called December 1 the first of three scheduled workshops. No rate was adopted and no option was chosen.</li>
-          <li>Clark asked staff to bring to the next workshop the covenant&rsquo;s exact limit on outside money, how many dollars that is, and which funds could be used.</li>
-          <li>Lory said the 2.5% yearly increase that follows either option could be cut to 1% or to nothing &ldquo;if things do turn out better.&rdquo;</li>
-          <li>Both options as presented take effect on January 1, 2027, with the first bill at the new rate in February. Two workshops are still to come before then.</li>
-          <li>Clark asked for a public open house on sewer rates. Staff did not set one at the meeting.</li>
-          <li>Regular council meetings include a public comment period, up to three minutes a speaker, for items not scheduled for a public hearing. Meeting notices are posted on the Utah Public Notice Website.</li>
-        </ul>
-        
-        <p class="v2-src">Source: December 1, 2026 recording at 1:14 and 1:30&ndash;1:31.</p>
-      </section>
-
-      <!-- ================================================================ -->
-      <section id="faq" aria-labelledby="faq-h">
-        <h2 id="faq-h">Common questions</h2>
-        <p>Where the city has not answered a question, this says so.</p>
-        <h3>Has the sewer rate increase been approved?</h3>
-        <p>
-          No. Staff presented two options at a work session on December 1, 2026. It was the first of three workshops, and the council took no vote.
-        </p>
-        <h3>When would my bill go up?</h3>
-        <p>
-          Both options as presented take effect January 1, 2027, and the first bill at the new rate would arrive in February. Option two adds a second increase on July 1, 2027. The council could change the dates.
-        </p>
-        <h3>Why is the city expanding its treatment plant?</h3>
-        <p>
-          The city&rsquo;s plant is rated for 2.4 million gallons a day and averages 1.9 million, and the city&rsquo;s engineers wrote that it &ldquo;is nearly at capacity for solids.&rdquo; Growth cannot go to the north area, which sends its sewage to the Timpanogos district, beyond its current boundary: the city&rsquo;s agreement with the district &ldquo;does not allow for additional land areas to be added.&rdquo; The city&rsquo;s plan costs the expansion to 6 million gallons a day at $188 million.
-        </p>
-        <h3>Why does everyone pay the same rate when the sewage goes to two different plants?</h3>
-        <p>
-          Until 2022, north-area homes paid a separate line for the Timpanogos district&rsquo;s charge. In March 2022 the council adopted one rate for every area; staff&rsquo;s proposal that night &ldquo;combines service areas so that all residents pay the same rate,&rdquo; the minutes say. The December 1 workshop did not revisit that choice.
-        </p>
-        <h3>Are developers helping pay for the expansion?</h3>
-        <p>
-          New construction pays a one-time sewer impact fee: $4,665 per home-sized connection in the south and west areas, and $622 in the north area plus $5,931 to the Timpanogos district. Staff counted impact fees toward the money the sewer fund needs. Staff did not say how much of the plant&rsquo;s cost impact fees will cover.
-        </p>
-        <h3>How much are data centers and other businesses paying?</h3>
-        <p>
-          Industrial users pay $41.62 a month for each typical home&rsquo;s worth of sewer use. Staff proposes billing businesses and industrial users on actual monthly use, which Lory said moves more of the cost off homes. Staff did not say how much more they would pay. Council Member Craig Whiting mentioned waiting for revenue from Meta and other new sources; no figure was given.
-        </p>
-        <h3>Could the city use other money to make the increase smaller?</h3>
-        <p>
-          Partly. Ruesch said the bond terms allow a one-time payment from another source, capped at what she recalled as about 10 to 15% of the total. Clark asked staff to bring the exact limit, its dollar amount and the funds that could be used to the next workshop. Wright said a one-time payment still leaves the sewer fund short in later years.
-        </p>
-        <h3>Why are our sewer rates higher than in neighboring cities?</h3>
-        <p>
-          Staff tied the increase to the plant expansion and its bond. Eagle Mountain also runs two treatment arrangements: the Timpanogos district treats north-area sewage, and the city runs its own plant for the south and west. Lehi, American Fork and Saratoga Springs send all their sewage to the district. Cities that run their own plants are compared <a href="#ownplant">below</a>.
-        </p>
-        <h3>Will sewer rates keep going up every year?</h3>
-        <p>
-          Yes, under the current schedule. The base and usage rates already rise 2.5% every July, and after either option the city goes back to that. Lory said the 2.5% could be cut to 1% or to nothing &ldquo;if things do turn out better.&rdquo; Separately, the Timpanogos district proposed raising its own rate 15% in January 2027.
-        </p>
-        <h3>How can I give feedback?</h3>
-        <p>
-          Speak during public comment at a regular City Council meeting, up to three minutes per speaker, or watch for the next sewer workshop on the Utah Public Notice Website. Clark asked for a public open house on sewer rates; none has been scheduled.
-        </p>
-        <p class="v2-src">
-          Sources: December 1, 2026 recording at 1:07&ndash;1:31; council minutes of March 1, 2022;
-          Eagle Mountain Consolidated Fee Schedule, section 16.1 and Appendix A (impact fees); the
-          city&rsquo;s wastewater plan update in the
-          <a href="https://www.utah.gov/pmn/files/1483815.pdf" rel="noopener">Planning Commission packet of September 8, 2026</a>.
-        </p>
-      </section>
-
-      <!-- ================================================================ -->
-      <section id="caveats" aria-labelledby="caveats-h">
-        <h2 id="caveats-h">What to know when comparing sewer rates</h2>
-        <ul>
-          <li><strong>Proposed bills against today&rsquo;s rates.</strong> Eagle Mountain&rsquo;s proposed 2027 bills are compared with other providers&rsquo; current rates. Many of those providers will raise their rates by 2027 too.</li>
-          <li><strong>The years differ.</strong> Cities set rates by fiscal year from July, sewer districts by calendar year from January, Murray from April and West Jordan from October. Each row shows when its rate took effect.</li>
-          <li><strong>One amount of water.</strong> Every bill here is for a home using 5,000 gallons. At other amounts the order changes: a home using more water in winter pays more under a usage rate, and a home using less pays less, while a flat rate stays the same. Salt Lake City and South Salt Lake, at $13 to $14 per 1,000 gallons, change fastest with use.</li>
-          <li><strong>Rates are moving.</strong> The Timpanogos district raised its charges to the cities it serves in January 2026, and its board took up a further 15% increase for January 2027. Salt Lake County districts set new rates each January.</li>
-          <li><strong>Some districts also levy a property tax.</strong> Some Salt Lake County sewer districts also collect a small property tax that is not in the monthly charge. Mt. Olympus&rsquo;s 2025 rate, 0.000163, comes to about $45 a year on a $500,000 home (<a href="https://mtoidut.gov/wp-content/uploads/2026/02/MOID-SL-CountyTax-Rate-History-Report.pdf" rel="noopener">county tax rate history</a>).</li>
-          <li><strong>Sewer only.</strong> Water, storm water and garbage charges are not included.</li>
-          <li><strong>Some homes pay a different rate.</strong> Spanish Fork charges newer accounts a higher base of $32.79; Payson homes treated by Salem pay $67.73 plus $1.76 per 1,000 gallons.</li>
-        </ul>
-        
-      </section>
-
-      <!-- ================================================================ -->
       <section id="utah" aria-labelledby="utah-h">
         <h2 id="utah-h">How do our rates compare to neighboring cities?</h2>
         <p>
@@ -425,6 +268,7 @@
           District (until June 2026 the Timpanogos Special Service District) for treatment, and some show the district&rsquo;s charge as its own line; those lines
           are added in.
         </p>
+        <p class="sw-note">These compare Eagle Mountain&rsquo;s proposed 2027 bill with other cities&rsquo; current rates, all at 5,000 gallons. <a href="#caveats">What to know when comparing</a>.</p>
         <figure class="sw-chart">
           <figcaption>Monthly sewer bill at 5,000 gallons, Utah County. Eagle Mountain&rsquo;s proposed July 2027 bills are set against other cities&rsquo; current rates, not their 2027 rates.</figcaption>
           <ol>
@@ -494,7 +338,9 @@
 
       <!-- ================================================================ -->
       <section id="ownplant" aria-labelledby="ownplant-h">
-        <h2 id="ownplant-h">What do cities with their own plants charge?</h2>
+        <details class="sw-fold">
+          <summary><h2 id="ownplant-h">What do cities with their own plants charge?</h2><span class="sw-hint">Nine city-run systems elsewhere in Utah, the closest match to Eagle Mountain&rsquo;s own plant</span></summary>
+          <div class="sw-in">
         <p>
           Most of Utah County&rsquo;s fast-growing north end pays the Timpanogos district to treat its
           sewage. The closer comparison for Eagle Mountain&rsquo;s south side is a city that owns and runs
@@ -539,11 +385,15 @@
           wastewater page; Cedar City&rsquo;s state permit; Nephi&rsquo;s Sanitary Sewer Management Plan.
           Grantsville figures are from Ordinance 2026-12 and its rate study.
         </p>
+          </div>
+        </details>
       </section>
 
       <!-- ================================================================ -->
       <section id="saltlake" aria-labelledby="saltlake-h">
-        <h2 id="saltlake-h">Sewer rates in Salt Lake County</h2>
+        <details class="sw-fold">
+          <summary><h2 id="saltlake-h">Sewer rates in Salt Lake County</h2><span class="sw-hint">13 providers, mostly sewer districts</span></summary>
+          <div class="sw-in">
         <p>
           Much of Salt Lake County is billed by sewer districts, not cities, and a district&rsquo;s area
           rarely matches a city line: Sandy, Midvale, Murray, Millcreek and South Salt Lake are each split
@@ -584,11 +434,15 @@
           June 2024; its $35.00 rate took effect on January 1, 2026, per the district&rsquo;s November 2025
           hearing notice.
         </p>
+          </div>
+        </details>
       </section>
 
       <!-- ================================================================ -->
       <section id="davis" aria-labelledby="davis-h">
-        <h2 id="davis-h">Sewer rates in Davis County</h2>
+        <details class="sw-fold">
+          <summary><h2 id="davis-h">Sewer rates in Davis County</h2><span class="sw-hint">10 cities, where districts run the plants</span></summary>
+          <div class="sw-in">
         <p>
           Davis County works the other way from Eagle Mountain&rsquo;s south side: cities own the local
           pipes, and three sewer districts own the treatment plants. North Davis serves the north of the
@@ -628,11 +482,207 @@
           <a href="https://sdsdut.gov/files/87289d034/Resolution+No.+110.pdf" rel="noopener">Resolution 110</a>;
           <a href="https://cdsewerUT.gov/wp-content/uploads/2025/12/Approved-Cost-Recovery-System-for-2026-July.pdf" rel="noopener">Central Davis&rsquo;s 2026 cost recovery system</a> ($42.00 a month).
         </p>
+          </div>
+        </details>
+      </section>
+
+      <!-- ================================================================ -->
+      <section id="caveats" aria-labelledby="caveats-h">
+        <details class="sw-fold">
+          <summary><h2 id="caveats-h">What to know when comparing sewer rates</h2><span class="sw-hint">Rate years differ, rates are moving, and every bill is for 5,000 gallons</span></summary>
+          <div class="sw-in">
+        <ul>
+          <li><strong>Proposed bills against today&rsquo;s rates.</strong> Eagle Mountain&rsquo;s proposed 2027 bills are compared with other providers&rsquo; current rates. Many of those providers will raise their rates by 2027 too.</li>
+          <li><strong>The years differ.</strong> Cities set rates by fiscal year from July, sewer districts by calendar year from January, Murray from April and West Jordan from October. Each row shows when its rate took effect.</li>
+          <li><strong>One amount of water.</strong> Every bill here is for a home using 5,000 gallons. At other amounts the order changes: a home using more water in winter pays more under a usage rate, and a home using less pays less, while a flat rate stays the same. Salt Lake City and South Salt Lake, at $13 to $14 per 1,000 gallons, change fastest with use.</li>
+          <li><strong>Rates are moving.</strong> The Timpanogos district raised its charges to the cities it serves in January 2026, and its board took up a further 15% increase for January 2027. Salt Lake County districts set new rates each January.</li>
+          <li><strong>Some districts also levy a property tax.</strong> Some Salt Lake County sewer districts also collect a small property tax that is not in the monthly charge. Mt. Olympus&rsquo;s 2025 rate, 0.000163, comes to about $45 a year on a $500,000 home (<a href="https://mtoidut.gov/wp-content/uploads/2026/02/MOID-SL-CountyTax-Rate-History-Report.pdf" rel="noopener">county tax rate history</a>).</li>
+          <li><strong>Sewer only.</strong> Water, storm water and garbage charges are not included.</li>
+          <li><strong>Some homes pay a different rate.</strong> Spanish Fork charges newer accounts a higher base of $32.79; Payson homes treated by Salem pay $67.73 plus $1.76 per 1,000 gallons.</li>
+        </ul>
+          </div>
+        </details>
+      </section>
+
+      <!-- ================================================================ -->
+      <section id="workshop" aria-labelledby="workshop-h">
+        <details class="sw-fold">
+          <summary><h2 id="workshop-h">Why does the city need more sewer revenue?</h2><span class="sw-hint">The $230 million bond, the loan-payment cushion, and $5.5 million a year</span></summary>
+          <div class="sw-in">
+        <p>
+          In 2026 the city borrowed $230 million for water and sewer projects by selling bonds. About
+          $207 million of that is for sewer, mainly expanding the city&rsquo;s wastewater treatment plant to
+          handle 6 million gallons a day and building the East Trunk Line, a main sewer pipeline. The plant
+          handles 2.4 million gallons a day and already averages 1.9 million; the city&rsquo;s engineers
+          wrote that it &ldquo;is nearly at capacity for solids&rdquo; (<a href="#plant">more on the plant</a>).
+          Richard Lory, a management analyst in the finance department, presented the rate options.
+        </p>
+        <p>
+          When the city borrowed the money, it agreed to keep a cushion above its loan payments. After
+          paying to run the system, the utility should take in $1.25 for every $1 it owes bondholders that
+          year (in the bond documents, a <strong>debt service coverage ratio</strong> of 1.25, set by the
+          <strong>bond covenant</strong>). Staff aimed lower for the sewer fund on its own, $1.00 for every
+          $1, and pledged water revenue as backup for the rest. To reach even that, staff counted
+          <strong>impact fees</strong>, the one-time fees new construction pays toward new infrastructure,
+          as revenue. Lory called that a concession because those fees depend on growth. Even with those
+          choices, staff said the sewer fund needs about <strong>$5.5 million more a year</strong>.
+        </p>
+        
+        
+        <p>
+          Staff also proposed changing how businesses are billed. Businesses would keep the same base
+          charge by meter size but pay usage on each month&rsquo;s actual gallons instead of a winter
+          average. Industrial users now pay $41.62 a month for each typical home&rsquo;s worth of sewer use
+          (an <strong>equivalent residential unit</strong>, or ERU); they would move to the same system as
+          other businesses. Lory said the change matches how other cities bill businesses and moves more of
+          the cost off homes. Staff did not say how much more businesses would pay. Homes stay on the
+          winter average.
+        </p>
+        <p>
+          Administrative Services Director Kimberly Ruesch told the council an earlier draft had a third
+          increase, in the budget year that starts July 2028. It would have built up money for future
+          repairs and equipment replacement and met the full $1.25 cushion from sewer revenue alone. Staff
+          dropped it to make the plan less aggressive. She said the sewer fund holds its required six months
+          of reserves, and projects under way are spending anything above that, so the proposal
+          &ldquo;would be the least aggressive that we could go.&rdquo; She said the city plans a fuller rate
+          study with an outside consultant, covering fees for pumping stations (lift stations) and what
+          industrial users pay for the wastewater they send and for cleaning it before it reaches the sewer
+          (industrial discharge and pretreatment).
+        </p>
+        <p class="v2-src">
+          Source: city council work session, December 1, 2026, item 1.B
+          (<a href="meetings/2026-12-01-city-council-719.html">meeting summary and transcript</a>),
+          <a href="https://eaglemountainut.portal.civicclerk.com/event/719/media" rel="noopener">recording</a>
+          at 1:07&ndash;1:23; the staff report in the
+          <a href="https://eaglemountainut.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3062,plainText=false)" rel="noopener">agenda packet</a>
+          has the background only, and no attachments.
+        </p>
+          </div>
+        </details>
+      </section>
+
+      <!-- ================================================================ -->
+      <section id="said" aria-labelledby="said-h">
+        <details class="sw-fold">
+          <summary><h2 id="said-h">Where do our elected officials stand?</h2><span class="sw-hint">One increase or two: how Clark, Whiting, Wright and Huish leaned</span></summary>
+          <div class="sw-in">
+        <p>
+          Mayor Jared Gray joined remotely and handed the lead to Mayor Pro Tem Melissa Clark. Members
+          split between doing it at once and phasing it in, and two raised using other city money to soften it.
+        </p>
+        <ul class="sw-who">
+          <li><strong>Melissa Clark</strong> (1:15, 1:27&ndash;1:31) wanted the increase spread over more
+            years than either option, saying residents have been &ldquo;hit really hard&rdquo; by the
+            economy and the tax increase. She asked for a public open house on sewer rates, like those held
+            on aviation and energy, and asked whether &ldquo;utility sale funds&rdquo; or other revenue
+            could soften the increase. &ldquo;We have families in our community that are putting groceries
+            on credit cards right now,&rdquo; she said.</li>
+          <li><strong>Craig Whiting</strong> (1:17, 1:29) asked whether the bond covenant leaves the council
+            any choice. Later he backed Clark&rsquo;s idea of using utility funds while the city waits for
+            revenue from Meta and other new sources: &ldquo;Maybe we can be creative in using the utility
+            funds and softening the challenge we&rsquo;ve got monetarily right now.&rdquo;</li>
+          <li><strong>Brett Wright</strong> (1:23&ndash;1:26) supported billing businesses on actual use and
+            favored one increase, saying the treatment plant had &ldquo;probably been postponed too long
+            already&rdquo; and that phasing costs more: &ldquo;For me it makes sense to just rip the
+            Band-Aid off.&rdquo;</li>
+          <li><strong>Zac Huish</strong> (1:26) favored phasing it over two steps, citing last
+            year&rsquo;s water increase and this year&rsquo;s property tax increase: &ldquo;If we have the
+            option to stretch it out over 2 years, that gives families time to absorb those costs.&rdquo;</li>
+          <li><strong>Rich Wood</strong> was invited to speak first; the recording has no comment from him on this item.</li>
+        </ul>
+        <p>
+          On the funds question, Ruesch said the covenant allows a one-time payment from another source
+          but caps it at what she recalled as about 10 to 15% of the total. Wright answered that a one-time
+          payment still leaves the fund unbalanced.
+        </p>
+        <p class="v2-src">
+          Source: December 1, 2026 recording, times as given. Speakers were identified from the chair&rsquo;s
+          name-calls in the recording; quotations are from a machine transcript checked against it.
+        </p>
+          </div>
+        </details>
+      </section>
+
+      <!-- ================================================================ -->
+      <section id="next" aria-labelledby="next-h">
+        <details class="sw-fold">
+          <summary><h2 id="next-h">When will a decision be made?</h2><span class="sw-hint">No vote yet; two more workshops</span></summary>
+          <div class="sw-in">
+        <ul>
+          <li>No date has been set for a vote. Lory called December 1 the first of three scheduled workshops. No rate was adopted and no option was chosen.</li>
+          <li>Clark asked staff to bring to the next workshop the covenant&rsquo;s exact limit on outside money, how many dollars that is, and which funds could be used.</li>
+          <li>Lory said the 2.5% yearly increase that follows either option could be cut to 1% or to nothing &ldquo;if things do turn out better.&rdquo;</li>
+          <li>Both options as presented take effect on January 1, 2027, with the first bill at the new rate in February. Two workshops are still to come before then.</li>
+          <li>Clark asked for a public open house on sewer rates. Staff did not set one at the meeting.</li>
+          <li>Regular council meetings include a public comment period, up to three minutes a speaker, for items not scheduled for a public hearing. Meeting notices are posted on the Utah Public Notice Website.</li>
+        </ul>
+        
+        <p class="v2-src">Source: December 1, 2026 recording at 1:14 and 1:30&ndash;1:31.</p>
+          </div>
+        </details>
+      </section>
+
+      <!-- ================================================================ -->
+      <section id="faq" aria-labelledby="faq-h">
+        <details class="sw-fold">
+          <summary><h2 id="faq-h">Common questions</h2><span class="sw-hint">Ten questions residents ask, answered from the record</span></summary>
+          <div class="sw-in">
+        <p>Where the city has not answered a question, this says so.</p>
+        <h3>Has the sewer rate increase been approved?</h3>
+        <p>
+          No. Staff presented two options at a work session on December 1, 2026. It was the first of three workshops, and the council took no vote.
+        </p>
+        <h3>When would my bill go up?</h3>
+        <p>
+          Both options as presented take effect January 1, 2027, and the first bill at the new rate would arrive in February. Option two adds a second increase on July 1, 2027. The council could change the dates.
+        </p>
+        <h3>Why is the city expanding its treatment plant?</h3>
+        <p>
+          The city&rsquo;s plant is rated for 2.4 million gallons a day and averages 1.9 million, and the city&rsquo;s engineers wrote that it &ldquo;is nearly at capacity for solids.&rdquo; Growth cannot go to the north area, which sends its sewage to the Timpanogos district, beyond its current boundary: the city&rsquo;s agreement with the district &ldquo;does not allow for additional land areas to be added.&rdquo; The city&rsquo;s plan costs the expansion to 6 million gallons a day at $188 million.
+        </p>
+        <h3>Why does everyone pay the same rate when the sewage goes to two different plants?</h3>
+        <p>
+          Until 2022, north-area homes paid a separate line for the Timpanogos district&rsquo;s charge. In March 2022 the council adopted one rate for every area; staff&rsquo;s proposal that night &ldquo;combines service areas so that all residents pay the same rate,&rdquo; the minutes say. The December 1 workshop did not revisit that choice.
+        </p>
+        <h3>Are developers helping pay for the expansion?</h3>
+        <p>
+          New construction pays a one-time sewer impact fee: $4,665 per home-sized connection in the south and west areas, and $622 in the north area plus $5,931 to the Timpanogos district. Staff counted impact fees toward the money the sewer fund needs. Staff did not say how much of the plant&rsquo;s cost impact fees will cover.
+        </p>
+        <h3>How much are data centers and other businesses paying?</h3>
+        <p>
+          Industrial users pay $41.62 a month for each typical home&rsquo;s worth of sewer use. Staff proposes billing businesses and industrial users on actual monthly use, which Lory said moves more of the cost off homes. Staff did not say how much more they would pay. Council Member Craig Whiting mentioned waiting for revenue from Meta and other new sources; no figure was given.
+        </p>
+        <h3>Could the city use other money to make the increase smaller?</h3>
+        <p>
+          Partly. Ruesch said the bond terms allow a one-time payment from another source, capped at what she recalled as about 10 to 15% of the total. Clark asked staff to bring the exact limit, its dollar amount and the funds that could be used to the next workshop. Wright said a one-time payment still leaves the sewer fund short in later years.
+        </p>
+        <h3>Why are our sewer rates higher than in neighboring cities?</h3>
+        <p>
+          Staff tied the increase to the plant expansion and its bond. Eagle Mountain also runs two treatment arrangements: the Timpanogos district treats north-area sewage, and the city runs its own plant for the south and west. Lehi, American Fork and Saratoga Springs send all their sewage to the district. Cities that run their own plants are compared <a href="#ownplant">below</a>.
+        </p>
+        <h3>Will sewer rates keep going up every year?</h3>
+        <p>
+          Yes, under the current schedule. The base and usage rates already rise 2.5% every July, and after either option the city goes back to that. Lory said the 2.5% could be cut to 1% or to nothing &ldquo;if things do turn out better.&rdquo; Separately, the Timpanogos district proposed raising its own rate 15% in January 2027.
+        </p>
+        <h3>How can I give feedback?</h3>
+        <p>
+          Speak during public comment at a regular City Council meeting, up to three minutes per speaker, or watch for the next sewer workshop on the Utah Public Notice Website. Clark asked for a public open house on sewer rates; none has been scheduled.
+        </p>
+        <p class="v2-src">
+          Sources: December 1, 2026 recording at 1:07&ndash;1:31; council minutes of March 1, 2022;
+          Eagle Mountain Consolidated Fee Schedule, section 16.1 and Appendix A (impact fees); the
+          city&rsquo;s wastewater plan update in the
+          <a href="https://www.utah.gov/pmn/files/1483815.pdf" rel="noopener">Planning Commission packet of September 8, 2026</a>.
+        </p>
+          </div>
+        </details>
       </section>
 
       <!-- ================================================================ -->
       <section id="bill" aria-labelledby="bill-h">
-        <h2 id="bill-h">How is my sewer bill calculated?</h2>
+        <details class="sw-fold">
+          <summary><h2 id="bill-h">How is my sewer bill calculated?</h2><span class="sw-hint">Base charge plus a charge on winter water use</span></summary>
+          <div class="sw-in">
         <p>
           Most Utah sewer bills have two parts. The <strong>base rate</strong> is a fixed monthly charge,
           usually set by the size of the water meter, that is owed whatever the household uses. The
@@ -656,11 +706,15 @@
         <p class="v2-src">
           Sources: Eagle Mountain Consolidated Fee Schedule, section 16.1; December 1, 2026 recording at 1:23&ndash;1:24.
         </p>
+          </div>
+        </details>
       </section>
 
       <!-- ================================================================ -->
       <section id="plant" aria-labelledby="plant-h">
-        <h2 id="plant-h">Where does our wastewater go?</h2>
+        <details class="sw-fold">
+          <summary><h2 id="plant-h">Where does our wastewater go?</h2><span class="sw-hint">North to the Timpanogos district, south and west to the city&rsquo;s plant</span></summary>
+          <div class="sw-in">
         <p>
           Eagle Mountain has two treatment arrangements. Its sewer system is split into three service
           areas. The north service area, with 8,027 of the city&rsquo;s 14,905 equivalent residential
@@ -682,11 +736,15 @@
           (service areas, unit counts, plant capacity, the district agreement and the $188 million estimate);
           Eagle Mountain Consolidated Fee Schedule, section 16.1.
         </p>
+          </div>
+        </details>
       </section>
 
       <!-- ================================================================ -->
       <section id="tssd" aria-labelledby="tssd-h">
-        <h2 id="tssd-h">How have sewer treatment costs changed?</h2>
+        <details class="sw-fold">
+          <summary><h2 id="tssd-h">How have sewer treatment costs changed?</h2><span class="sw-hint">What the Timpanogos district charges, and what the city has paid it</span></summary>
+          <div class="sw-in">
         <p>
           Some residents say the Timpanogos district keeps raising what it charges Eagle Mountain while
           the city holds its own sewer rate flat. The district has raised its rate three times since 2024, by 40%, 15% and 15%. The
@@ -780,11 +838,15 @@
           (average user charge $546.32 a year). Payments and billing: the city&rsquo;s ClearGov budget
           data, sewer fund account 4581 &ldquo;TSSD Services&rdquo; and accounts 35200 and 35211.
         </p>
+          </div>
+        </details>
       </section>
 
       <!-- ================================================================ -->
       <section id="method" aria-labelledby="method-h">
-        <h2 id="method-h">Sources and method</h2>
+        <details class="sw-fold">
+          <summary><h2 id="method-h">Sources and method</h2><span class="sw-hint">Where every figure comes from, and how to send a correction</span></summary>
+          <div class="sw-in">
         <p>
           Every rate on this page comes from the provider&rsquo;s own fee schedule or rate page, linked
           in its row. Every statement about the December 1 workshop comes from the city&rsquo;s
@@ -797,9 +859,29 @@
           <a href="mailto:civicrollcall@gmail.com?subject=Sewer%20rates">civicrollcall@gmail.com</a>.
         </p>
         <p class="v2-src">Page compiled December 3, 2026 from providers&rsquo; published rates and the city&rsquo;s recording of the December 1, 2026 council meeting.</p>
+          </div>
+        </details>
       </section>
 
+
     </main>
+    <script>
+      (function () {
+        function openFor(hash) {
+          if (!hash || hash.length < 2) return;
+          var el = document.getElementById(decodeURIComponent(hash.slice(1)));
+          if (!el) return;
+          var d = el.querySelector('details.sw-fold') || el.closest('details.sw-fold');
+          if (d && !d.open) { d.open = true; el.scrollIntoView(); }
+        }
+        document.addEventListener('click', function (e) {
+          var a = e.target.closest && e.target.closest('a[href^="#"]');
+          if (a) openFor(a.getAttribute('href'));
+        });
+        window.addEventListener('hashchange', function () { openFor(location.hash); });
+        openFor(location.hash);
+      })();
+    </script>
 
     <div class="v2-chrome" data-chrome="bottom">
     <!-- BEGIN generated:nav (ingest/build_nav.py) -->
