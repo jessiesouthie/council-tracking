@@ -169,9 +169,10 @@ NAV: tuple[Item, ...] = (
         children=(
             Child("Data centers", "data-centers.html"),
             Child("Tax referendum", "referendum.html"),
+            Child("Sewer rates", "sewer.html"),
         ),
         mobile=False,
-        blurb="subjects that run across years of meetings: the data centers and the tax referendum.",
+        blurb="subjects that run across years of meetings: the data centers, the tax referendum and sewer rates.",
     ),
     # Reference, not a destination anyone arrives looking for. It stays off the
     # mobile bar — five is the most a bottom bar can hold before the labels stop

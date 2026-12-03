@@ -100,6 +100,10 @@ PAGES: list[dict] = [
     # Same kind of page; it moves when the petition, the clerk or a court does.
     {"path": "referendum.html", "priority": "0.7", "changefreq": "weekly",
      "data": []},
+    # Rates move each July (cities) and January (districts); the city's own
+    # increase is still in workshops.
+    {"path": "sewer.html", "priority": "0.7", "changefreq": "monthly",
+     "data": []},
     {"path": "motions.html", "priority": "0.7", "changefreq": "weekly",
      "data": ["data.json"], "body_scoped": "motions"},
     {"path": "definitions.html", "priority": "0.7", "changefreq": "monthly",
