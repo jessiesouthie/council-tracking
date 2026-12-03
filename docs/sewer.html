@@ -135,6 +135,8 @@
       .sw-in > ul li, .sw-in > ol li { margin-bottom: 10px; }
       .sw-in h3 { font-size: var(--fs-md); font-weight: 700; margin: 10px 0 0; }
       @media print { .sw-fold > .sw-in { display: flex !important; } }
+      .sw-callout { padding: 12px 16px; border-left: 4px solid var(--blue); background: var(--blue-soft); border-radius: var(--r-sm); }
+      .sw-callout p { margin: 0; font-size: var(--fs-md); }
       @media (max-width: 640px) {
         .sw-cards { grid-template-columns: 1fr; }
         .sw-chart li { grid-template-columns: 1fr 4.5rem; }
@@ -177,8 +179,9 @@
         <p class="v2-toc-lab">On this page</p>
         <ul>
         <li><a href="#now">How much will my sewer bill increase?</a></li>
-        <li><a href="#utah">How do our rates compare to neighboring cities?</a></li>
-        <li><a href="#ownplant">What do cities with their own plants charge?</a></li>
+        <li><a href="#ownplant">How do we compare with cities that run their own plant?</a></li>
+        <li><a href="#tssd">The Timpanogos district&rsquo;s rates are going up</a></li>
+        <li><a href="#utah">All Utah County cities</a></li>
         <li><a href="#saltlake">Sewer rates in Salt Lake County</a></li>
         <li><a href="#davis">Sewer rates in Davis County</a></li>
         <li><a href="#caveats">What to know when comparing sewer rates</a></li>
@@ -188,7 +191,6 @@
         <li><a href="#faq">Common questions</a></li>
         <li><a href="#bill">How is my sewer bill calculated?</a></li>
         <li><a href="#plant">Where does our wastewater go?</a></li>
-        <li><a href="#tssd">How have sewer treatment costs changed?</a></li>
         <li><a href="#method">Sources and method</a></li>
       </ul>
       </nav>
@@ -246,10 +248,10 @@
           and usage rates behind it, so bills at other water use cannot be worked out yet.
         </p>
         <p>
-          At $87.45 or $88.28, a typical Eagle Mountain bill would rank second among the 16 Utah County
-          cities on this page, behind Elk Ridge&rsquo;s flat $89.50. That compares Eagle Mountain&rsquo;s
-          proposed 2027 bill with other cities&rsquo; current rates, and many of them will raise rates by
-          then too. <a href="#utah">See the comparison</a>.
+          At $87.45 or $88.28, a typical Eagle Mountain bill would be the highest of the 16 city-run
+          systems on this page, about $20 above Grantsville, and second of the 16 Utah County cities,
+          behind Elk Ridge&rsquo;s flat $89.50. Those compare Eagle Mountain&rsquo;s proposed 2027 bill with
+          other cities&rsquo; current rates. <a href="#ownplant">See the comparison</a>.
         </p>
         <p class="v2-src">
           Sources: Eagle Mountain <a href="https://eaglemountain.gov/wp-content/uploads/2026/03/Consolidated-Fee-Schedule-Current.pdf" rel="noopener">Consolidated Fee Schedule</a>,
@@ -259,8 +261,203 @@
       </section>
 
       <!-- ================================================================ -->
+      <section id="ownplant" aria-labelledby="ownplant-h">
+        <h2 id="ownplant-h">How do we compare with cities that run their own plant?</h2>
+        <p>
+          Eagle Mountain runs its own treatment plant for the south and west of the city and is borrowing
+          to expand it. The fairest comparison is with other Utah cities that own and run their plant
+          and pay for it through their own sewer bills. Below are 15 of them, six in Utah County and nine
+          elsewhere, each at 5,000 gallons.
+        </p>
+        <p class="sw-note">Eagle Mountain&rsquo;s proposed July 2027 bills are set against these cities&rsquo; current rates, not their 2027 rates. <a href="#caveats">What to know when comparing</a>.</p>
+        <figure class="sw-chart">
+          <figcaption>Monthly sewer bill at 5,000 gallons, Eagle Mountain and cities that run their own treatment plant.</figcaption>
+          <ol>
+            <li class="is-prop"><span class="sw-ch-name">Eagle Mountain, option two, July 2027</span><span class="sw-ch-bar" style="--w:98.1%"></span><span class="sw-ch-val">$88.28</span></li>
+            <li class="is-prop"><span class="sw-ch-name">Eagle Mountain, option one, July 2027</span><span class="sw-ch-bar" style="--w:97.2%"></span><span class="sw-ch-val">$87.45</span></li>
+            <li><span class="sw-ch-name">Grantsville</span><span class="sw-ch-bar" style="--w:75.3%"></span><span class="sw-ch-val">$67.80</span></li>
+            <li><span class="sw-ch-name">Payson</span><span class="sw-ch-bar" style="--w:68.9%"></span><span class="sw-ch-val">$62.02</span></li>
+            <li class="is-em"><span class="sw-ch-name">Eagle Mountain, today</span><span class="sw-ch-bar" style="--w:66.9%"></span><span class="sw-ch-val">$60.18</span></li>
+            <li><span class="sw-ch-name">Salem</span><span class="sw-ch-bar" style="--w:61.7%"></span><span class="sw-ch-val">$55.56</span></li>
+            <li><span class="sw-ch-name">Santaquin</span><span class="sw-ch-bar" style="--w:57.7%"></span><span class="sw-ch-val">$51.90</span></li>
+            <li><span class="sw-ch-name">Hyrum</span><span class="sw-ch-bar" style="--w:55.6%"></span><span class="sw-ch-val">$50.00</span></li>
+            <li><span class="sw-ch-name">Spanish Fork</span><span class="sw-ch-bar" style="--w:54.9%"></span><span class="sw-ch-val">$49.45</span></li>
+            <li><span class="sw-ch-name">Orem</span><span class="sw-ch-bar" style="--w:45.0%"></span><span class="sw-ch-val">$40.50</span></li>
+            <li><span class="sw-ch-name">Springville</span><span class="sw-ch-bar" style="--w:41.9%"></span><span class="sw-ch-val">$37.73</span></li>
+            <li><span class="sw-ch-name">Tooele</span><span class="sw-ch-bar" style="--w:41.0%"></span><span class="sw-ch-val">$36.88</span></li>
+            <li><span class="sw-ch-name">Logan</span><span class="sw-ch-bar" style="--w:40.6%"></span><span class="sw-ch-val">$36.51</span></li>
+            <li><span class="sw-ch-name">Brigham City</span><span class="sw-ch-bar" style="--w:38.9%"></span><span class="sw-ch-val">$35.00</span></li>
+            <li><span class="sw-ch-name">Tremonton</span><span class="sw-ch-bar" style="--w:37.6%"></span><span class="sw-ch-val">$33.80</span></li>
+            <li><span class="sw-ch-name">St. George</span><span class="sw-ch-bar" style="--w:26.5%"></span><span class="sw-ch-val">$23.85</span></li>
+            <li><span class="sw-ch-name">Cedar City</span><span class="sw-ch-bar" style="--w:25.6%"></span><span class="sw-ch-val">$23.00</span></li>
+            <li><span class="sw-ch-name">Nephi</span><span class="sw-ch-bar" style="--w:16.8%"></span><span class="sw-ch-val">$15.10</span></li>
+          </ol>
+          <p class="sw-ch-key"><span class="k-prop"></span> Proposed <span class="k-em"></span> Eagle Mountain today <span class="k-oth"></span> Other cities</p>
+        </figure>
+        <div class="v2-tablewrap">
+          <table class="v2-table sw-table">
+            <caption>Residential sewer, monthly, for Eagle Mountain and cities that own and run their treatment plant. Bill at 5,000 gallons. Tooele bills per 100 cubic feet; its rate is converted at 748 gallons.</caption>
+            <thead><tr><th scope="col">City</th><th scope="col">Bill at 5,000 gal</th><th scope="col" class="num">Base</th><th scope="col" class="num">Per 1,000 gal</th><th scope="col">Usage measured on</th></tr></thead>
+            <tbody>
+              <tr><th scope="row"><a href="https://www.utah.gov/pmn/files/1415101.pdf" rel="noopener">Grantsville</a><span class="sw-note">Tooele County. Building a new plant.</span><span class="sw-yr">FY2026&ndash;27, Ord. 2026-12</span></th><td class="sw-billcell"><span class="sw-bill">$67.80</span><span class="sw-bar" style="--w:75.3%"></span></td><td class="num" data-l="Base">$40.00</td><td class="num" data-l="Per 1,000 gal">$5.56</td><td data-l="Measured on">Winter average</td></tr>
+              <tr><th scope="row"><a href="https://www.paysonutah.gov/DocumentCenter/View/3312" rel="noopener">Payson</a><span class="sw-note">Utah County</span><span class="sw-treat">Treated by its own plant</span><span class="sw-yr">Current schedule, posted Sep 2026</span></th><td class="sw-billcell"><span class="sw-bill">$62.02</span><span class="sw-bar" style="--w:68.9%"></span></td><td class="num" data-l="Base">$53.32</td><td class="num" data-l="Per 1,000 gal">$1.74</td><td data-l="Measured on">Winter average</td></tr>
+              <tr class="sw-em"><th scope="row"><a href="https://eaglemountain.gov/wp-content/uploads/2026/03/Consolidated-Fee-Schedule-Current.pdf" rel="noopener">Eagle Mountain</a><span class="sw-note">Utah County</span><span class="sw-treat">Treated by its own plant (south and west) and the Timpanogos district (north)</span><span class="sw-yr">FY2026&ndash;27</span></th><td class="sw-billcell"><span class="sw-bill">$60.18</span><span class="sw-bar is-em" style="--w:66.9%"></span></td><td class="num" data-l="Base">$36.48</td><td class="num" data-l="Per 1,000 gal">$4.74</td><td data-l="Measured on">Winter average</td></tr>
+              <tr><th scope="row"><a href="https://media.rainpos.com/1443/Fee_Schedule_7_1_26_20260714093300.pdf" rel="noopener">Salem</a><span class="sw-note">Utah County</span><span class="sw-treat">Treated by its own plant</span><span class="sw-yr">Jul 2025, unchanged Jul 2026</span></th><td class="sw-billcell"><span class="sw-bill">$55.56</span><span class="sw-bar" style="--w:61.7%"></span></td><td class="num" data-l="Base">$47.91</td><td class="num" data-l="Per 1,000 gal">$1.53 (rises in tiers)</td><td data-l="Measured on">Water use</td></tr>
+              <tr><th scope="row"><a href="https://www.santaquin.gov/1880/Fees-View" rel="noopener">Santaquin</a><span class="sw-note">Utah County</span><span class="sw-treat">Treated by its own plant</span><span class="sw-yr">Jun 2026</span></th><td class="sw-billcell"><span class="sw-bill">$51.90</span><span class="sw-bar" style="--w:57.7%"></span></td><td class="num" data-l="Base">$46.70</td><td class="num" data-l="Per 1,000 gal">$1.04</td><td data-l="Measured on">Monthly water use</td></tr>
+              <tr><th scope="row"><a href="https://mccmeetingspublic.blob.core.usgovcloudapi.net/hyrumut-meet-ec75befe8f754d878439ad657ee28f87/ITEM-Attachment-001-df721c14e5434f559fd8036a92f5e033.pdf" rel="noopener">Hyrum</a><span class="sw-note">Cache County</span><span class="sw-yr">Nov 2025</span></th><td class="sw-billcell"><span class="sw-bill">$50.00</span><span class="sw-bar" style="--w:55.6%"></span></td><td class="num" data-l="Base">$50.00 flat</td><td class="num" data-l="Per 1,000 gal">none</td><td data-l="Measured on">Flat</td></tr>
+              <tr><th scope="row"><a href="https://www.spanishfork.gov/living-in-our-community/utility-billing/utility-rates/" rel="noopener">Spanish Fork</a><span class="sw-note">Utah County</span><span class="sw-treat">Treated by its own plant, co-owned with Mapleton</span><span class="sw-yr">Sep 2026</span></th><td class="sw-billcell"><span class="sw-bill">$49.45</span><span class="sw-bar" style="--w:54.9%"></span></td><td class="num" data-l="Base">$31.10</td><td class="num" data-l="Per 1,000 gal">$3.67</td><td data-l="Measured on">Winter average</td></tr>
+              <tr><th scope="row"><a href="https://orem.gov/wp-content/uploads/2026/05/Tentative-Budget-Presentation-FY-2027.pptx.pdf" rel="noopener">Orem</a><span class="sw-note">Utah County</span><span class="sw-treat">Treated by its own plant</span><span class="sw-yr">FY2026&ndash;27 as proposed; adoption not confirmed</span></th><td class="sw-billcell"><span class="sw-bill">$40.50</span><span class="sw-bar" style="--w:45.0%"></span></td><td class="num" data-l="Base">$25.00</td><td class="num" data-l="Per 1,000 gal">$3.10</td><td data-l="Measured on">Not stated</td></tr>
+              <tr><th scope="row"><a href="https://www.springvilleutah.gov/finance/wp-content/uploads/sites/6/2026/09/FY-2027-Comprehensive-Fee-Schedule.pdf" rel="noopener">Springville</a><span class="sw-note">Utah County</span><span class="sw-treat">Treated by its own plant</span><span class="sw-yr">FY2026&ndash;27</span></th><td class="sw-billcell"><span class="sw-bill">$37.73</span><span class="sw-bar" style="--w:41.9%"></span></td><td class="num" data-l="Base">$29.08</td><td class="num" data-l="Per 1,000 gal">$1.73</td><td data-l="Measured on">Winter average</td></tr>
+              <tr><th scope="row"><a href="https://files.tooelecity.gov/Documents/FeeSchedules/Utility%20Fee%20Schedule%20(05-22-2026).pdf" rel="noopener">Tooele</a><span class="sw-note">Tooele County</span><span class="sw-yr">May 2026</span></th><td class="sw-billcell"><span class="sw-bill">$36.88</span><span class="sw-bar" style="--w:41.0%"></span></td><td class="num" data-l="Base">$12.68</td><td class="num" data-l="Per 1,000 gal">$4.84</td><td data-l="Measured on">Winter average</td></tr>
+              <tr><th scope="row"><a href="https://www.loganutah.gov/departments/utilbill/Summary%20Rate%20Schedule%2010.1.26.pdf" rel="noopener">Logan</a><span class="sw-note">Cache County. Regional plant also treats six nearby cities. Plus a 6% franchise fee.</span><span class="sw-yr">Oct 2026</span></th><td class="sw-billcell"><span class="sw-bill">$36.51</span><span class="sw-bar" style="--w:40.6%"></span></td><td class="num" data-l="Base">$36.51 flat</td><td class="num" data-l="Per 1,000 gal">none</td><td data-l="Measured on">Flat</td></tr>
+              <tr><th scope="row"><a href="https://www.utah.gov/pmn/files/1416501.pdf" rel="noopener">Brigham City</a><span class="sw-note">Box Elder County. $2 per 1,000 gallons above a threshold the schedule does not state.</span><span class="sw-yr">2026 fee schedule</span></th><td class="sw-billcell"><span class="sw-bill">$35.00</span><span class="sw-bar" style="--w:38.9%"></span></td><td class="num" data-l="Base">$35.00</td><td class="num" data-l="Per 1,000 gal">see note</td><td data-l="Measured on">Flat</td></tr>
+              <tr><th scope="row"><a href="https://www.utah.gov/pmn/files/1494509.pdf" rel="noopener">Tremonton</a><span class="sw-note">Box Elder County. Treatment $28.30 plus collection $5.50.</span><span class="sw-yr">Schedule in Res. 26-60, 6 Oct 2026 agenda</span></th><td class="sw-billcell"><span class="sw-bill">$33.80</span><span class="sw-bar" style="--w:37.6%"></span></td><td class="num" data-l="Base">$33.80 flat</td><td class="num" data-l="Per 1,000 gal">none</td><td data-l="Measured on">Flat</td></tr>
+              <tr><th scope="row"><a href="https://sgcityutah.gov/Documents/Departments/Budget/2027%20Budget%20Files/2026.07.16%20%20Adopted%20FY27%20Master%20Fee%20Schedule.pdf" rel="noopener">St. George</a><span class="sw-note">Washington County. Local $7.70 plus regional plant $16.15.</span><span class="sw-yr">FY2026&ndash;27</span></th><td class="sw-billcell"><span class="sw-bill">$23.85</span><span class="sw-bar" style="--w:26.5%"></span></td><td class="num" data-l="Base">$23.85 flat</td><td class="num" data-l="Per 1,000 gal">none</td><td data-l="Measured on">Flat</td></tr>
+              <tr><th scope="row"><a href="https://cedarcityut.gov/DocumentCenter/View/8336/Citywide-Consolidated-Fee-Schedule---Sept-2026?bidId=" rel="noopener">Cedar City</a><span class="sw-note">Iron County</span><span class="sw-yr">Sep 2026</span></th><td class="sw-billcell"><span class="sw-bill">$23.00</span><span class="sw-bar" style="--w:25.6%"></span></td><td class="num" data-l="Base">$23.00 flat</td><td class="num" data-l="Per 1,000 gal">none</td><td data-l="Measured on">Flat</td></tr>
+              <tr><th scope="row"><a href="https://www.nephi.utah.gov/DocumentCenter/View/4312/Fee-Schedule-Report-PDF-11-17-26" rel="noopener">Nephi</a><span class="sw-note">Juab County</span><span class="sw-yr">Nov 2026</span></th><td class="sw-billcell"><span class="sw-bill">$15.10</span><span class="sw-bar" style="--w:16.8%"></span></td><td class="num" data-l="Base">$15.10 flat</td><td class="num" data-l="Per 1,000 gal">none</td><td data-l="Measured on">Flat</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>
+          At today&rsquo;s $60.18, Eagle Mountain is third on this list, after Grantsville and Payson.
+          At $87.45 or $88.28 it would be first, about $20 a month above Grantsville.
+        </p>
+        <p>
+          <strong>Grantsville is the nearest match.</strong> It is building a new treatment plant, budgeted
+          at $48.4 million, paid for with a $16 million state loan and a planned $25.2 million bond. Its rate
+          study, adopted on April 1, 2026, aims for the same $1.25-per-$1 cushion on loan payments (debt service coverage ratio) that Eagle
+          Mountain&rsquo;s bond requires, plus 180 days of cash. The typical Grantsville bill rose 33% in
+          FY2025&ndash;26 and about 30% in FY2026&ndash;27, when the city switched from a flat $53.60 to a
+          base and usage rate; a further 20% is scheduled for FY2027&ndash;28.
+        </p>
+        <p>
+          The six Utah County cities all add a charge for water use, as Eagle Mountain does. Of the nine
+          elsewhere, only Grantsville and Tooele do; the other seven charge homes one flat monthly amount,
+          so their bill is the same at any water use.
+        </p>
+        <div class="sw-callout">
+          <p>
+            <strong>Eagle Mountain also pays the Timpanogos district.</strong> Sewage from the north of the
+            city, about 54% of homes, goes to the Timpanogos district&rsquo;s plant, not the city&rsquo;s.
+            The district held its rate from 2014 to 2023, then raised it 40% in January 2024, 15% in 2025
+            and 15% in 2026, and proposed another 15% for January 2027. The cities in this table do not pay
+            that district. <a href="#tssd">How the district&rsquo;s charges compare with the city&rsquo;s rate</a>.
+          </p>
+        </div>
+        <p class="v2-src">
+          Sources: each city&rsquo;s fee schedule, rate resolution or ordinance, linked in its row, read and
+          checked in November and December 2026. Plant ownership: state discharge permits for Payson, Provo,
+          Salem and Brigham City; Spanish Fork and Mapleton&rsquo;s interlocal agreement (Spanish Fork owns
+          73.6% of the plant; Mapleton, which owns 26.4% but does not run it, is left out); Springville&rsquo;s
+          and Santaquin&rsquo;s own plans; Logan&rsquo;s wastewater page; Cedar City&rsquo;s state permit;
+          Nephi&rsquo;s Sanitary Sewer Management Plan. Provo runs its own plant but publishes no fee schedule
+          that could be read. Grantsville figures are from Ordinance 2026-12 and its rate study.
+        </p>
+      </section>
+
+      <!-- ================================================================ -->
+      <section id="tssd" aria-labelledby="tssd-h">
+        <h2 id="tssd-h">The Timpanogos district&rsquo;s rates are going up</h2>
+        <p>
+          Some residents say the Timpanogos district keeps raising what it charges Eagle Mountain while
+          the city holds its own sewer rate flat. The district has raised its rate three times since 2024, by 40%, 15% and 15%. The
+          city has raised its rate too, by less, and in 2022 it folded the district&rsquo;s charge into one
+          rate, so north-area bills stopped listing it as a separate line.
+        </p>
+        <h3>The district&rsquo;s rate</h3>
+        <p>
+          The district bills each city by the gallon, with an added charge for how much treatment the wastewater needs. It held
+          its rate from 2014 through 2023, then raised it 40% in January 2024, 15% in 2025 and 15% in 2026,
+          to $5.69 per 1,000 gallons. Its board took public comment on November 20, 2025 on a further 15%,
+          to $6.54 from January 2027. We found no record of the final vote. At $6.54, the district would
+          charge more than twice its 2023 rate.
+        </p>
+        <h3>The city&rsquo;s rate</h3>
+        <p>
+          Until 2022, north-area homes paid a separate &ldquo;Treatment Fee (TSSD)&rdquo; of $25.89 a month
+          on top of the city&rsquo;s $15.25, and the city raised that line when the district raised its
+          rate. &ldquo;When TSSD raises the rate, the city needs to raise its rate in order to collect the
+          increased amount and pass it on to TSSD,&rdquo; the city recorder told the Daily Herald in 2014.
+          In March 2022 the council replaced the three area rates with one rate of $45.75 for everyone,
+          rising 2.5% a year. In July 2024 it switched to a base charge plus a charge on winter water use,
+          kept the 2.5% yearly increase, and set a 5,000-gallon home&rsquo;s bill at $57.27. That home pays
+          $60.18 now.
+        </p>
+        <div class="v2-tablewrap">
+          <table class="v2-table sw-table">
+            <caption>One north-area home using 5,000 gallons a month. &ldquo;District charge&rdquo; is the district&rsquo;s rate times 5,000 gallons. &ldquo;Left for the city&rdquo; is the bill minus that charge, the money that pays for the city&rsquo;s pipes, plant and debt. The district sets its rate each January and the city in July. We worked the district&rsquo;s 2022 and 2024 rates back from its published 2025 rate and its stated increases.</caption>
+            <thead><tr><th scope="col">Year</th><th scope="col" class="num">District rate, per 1,000 gal</th><th scope="col" class="num">District charge for this home</th><th scope="col" class="num">Eagle Mountain bill</th><th scope="col" class="num">Left for the city</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">2022</th><td class="num" data-l="District rate, per 1,000 gal">$3.07</td><td class="num" data-l="District charge for this home">$15.35</td><td class="num" data-l="Eagle Mountain bill">$45.75</td><td class="num" data-l="Left for the city">$30.40</td></tr>
+              <tr><th scope="row">2024</th><td class="num" data-l="District rate, per 1,000 gal">$4.30 from January</td><td class="num" data-l="District charge for this home">$21.50</td><td class="num" data-l="Eagle Mountain bill">$57.27 from July</td><td class="num" data-l="Left for the city">$35.77</td></tr>
+              <tr><th scope="row">2025</th><td class="num" data-l="District rate, per 1,000 gal">$4.95</td><td class="num" data-l="District charge for this home">$24.75</td><td class="num" data-l="Eagle Mountain bill">$58.69</td><td class="num" data-l="Left for the city">$33.94</td></tr>
+              <tr class="sw-em"><th scope="row">2026</th><td class="num" data-l="District rate, per 1,000 gal">$5.69</td><td class="num" data-l="District charge for this home">$28.45</td><td class="num" data-l="Eagle Mountain bill">$60.18</td><td class="num" data-l="Left for the city">$31.73</td></tr>
+              <tr><th scope="row">2027, proposed</th><td class="num" data-l="District rate, per 1,000 gal">$6.54</td><td class="num" data-l="District charge for this home">$32.70</td><td class="num" data-l="Eagle Mountain bill">$85.32 (option one)</td><td class="num" data-l="Left for the city">$52.62</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>
+          Between 2022 and 2026 the district&rsquo;s charge for this home rose $13.10 a month and the
+          city&rsquo;s bill rose $14.43. The district&rsquo;s increases took $13.10 of the city&rsquo;s
+          $14.43, and the amount left for the city&rsquo;s own costs went from $30.40 to $31.73. The 2023
+          row is left out: the district held its rate that year, and the city&rsquo;s only change was its
+          scheduled 2.5%. The district bills the city on total flow and waste strength, not per home, so
+          the district column is an estimate. It applies to the north area, whose sewage goes to the
+          district; south and west homes pay the same city rate for the city&rsquo;s own plant.
+        </p>
+        <h3>The city&rsquo;s payments to the district</h3>
+        <p>
+          The city paid the district $1.74 million in FY2022&ndash;23 and $3.23 million in FY2024&ndash;25,
+          and budgeted $4.78 million for FY2025&ndash;26. Growth drove part of that rise: the north area
+          sent the district 1.28 million gallons a day in 2022 and a projected 2.23 million in 2024. The
+          district&rsquo;s rate drove the rest. On May 21, 2024, presenting the sewer rate study, city staff
+          told the council the district&rsquo;s increases would add $67,114.53 a month to the city&rsquo;s
+          costs. Payments to the district took 22% of the city&rsquo;s sewer billing in FY2022&ndash;23 and
+          take a budgeted 39% in FY2025&ndash;26.
+        </p>
+        <div class="v2-tablewrap">
+          <table class="v2-table sw-table">
+            <caption>Eagle Mountain&rsquo;s payments to the Timpanogos district. Payments run on city fiscal years (July to June) and show actual spending except where marked budget. Flow shows the district&rsquo;s calendar-year average for Eagle Mountain.</caption>
+            <thead><tr><th scope="col">Fiscal year</th><th scope="col">Paid to TSSD</th><th scope="col">Share of city sewer billing</th><th scope="col">City flow to TSSD, calendar year</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">FY2018&ndash;19</th><td data-l="Paid to TSSD">$1.16M</td><td data-l="Share of city sewer billing">27%</td><td data-l="City flow to TSSD, calendar year">1.10 million gal a day</td></tr>
+              <tr><th scope="row">FY2019&ndash;20</th><td data-l="Paid to TSSD">$1.18M</td><td data-l="Share of city sewer billing">25%</td><td data-l="City flow to TSSD, calendar year">1.12</td></tr>
+              <tr><th scope="row">FY2020&ndash;21</th><td data-l="Paid to TSSD">$1.34M</td><td data-l="Share of city sewer billing">23%</td><td data-l="City flow to TSSD, calendar year">1.26</td></tr>
+              <tr><th scope="row">FY2021&ndash;22</th><td data-l="Paid to TSSD">$1.25M</td><td data-l="Share of city sewer billing">19%</td><td data-l="City flow to TSSD, calendar year">1.28</td></tr>
+              <tr><th scope="row">FY2022&ndash;23</th><td data-l="Paid to TSSD">$1.74M</td><td data-l="Share of city sewer billing">22%</td><td data-l="City flow to TSSD, calendar year">1.85</td></tr>
+              <tr><th scope="row">FY2023&ndash;24</th><td data-l="Paid to TSSD">$2.70M</td><td data-l="Share of city sewer billing">31%</td><td data-l="City flow to TSSD, calendar year">2.23 (district projection)</td></tr>
+              <tr><th scope="row">FY2024&ndash;25</th><td data-l="Paid to TSSD">$3.23M</td><td data-l="Share of city sewer billing">29%</td><td data-l="City flow to TSSD, calendar year">not yet published</td></tr>
+              <tr><th scope="row">FY2025&ndash;26 budget</th><td data-l="Paid to TSSD">$4.78M</td><td data-l="Share of city sewer billing">39% of budgeted billing</td><td data-l="City flow to TSSD, calendar year">not yet published</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>
+          At the December 1 workshop, staff tied the proposed increase to the city&rsquo;s plant expansion
+          and its $230 million bond, and did not mention the district.
+        </p>
+        <p class="v2-src">
+          Sources: the district&rsquo;s rate hearing notice,
+          <a href="https://www.utah.gov/pmn/files/1338873.pdf" rel="noopener">November 20, 2025</a>
+          ($4.95, $5.69 and $6.54);
+          <a href="https://timpssd.gov/vertical/sites/%7B44A246F8-BFA3-47B4-AB17-F26763081E82%7D/uploads/20250520-impanogos_Special_Service_District_Budget_Document_2024-2025.pdf" rel="noopener">its 2024&ndash;2025 budget document</a>
+          (the 40% and 15% increases, and flow by city);
+          <a href="https://lehifreepress.com/2025/12/18/lehis-tssd-sewer-rates-to-increase-over-100-by-2027/" rel="noopener">Lehi Free Press, December 18, 2025</a>
+          (first change since 2014);
+          <a href="https://www.heraldextra.com/news/2014/jul/13/timpanogos-special-service-district-raises-rate-most-cities-pass-hike-on-to-residents/" rel="noopener">Daily Herald, July 13, 2014</a>.
+          City rates: the
+          <a href="https://web.archive.org/web/20210809230050/https://eaglemountaincity.com/wp-content/uploads/2021/07/Consolidated-Fee-Schedule-Current.pdf" rel="noopener">July 2021 fee schedule</a>;
+          council minutes of March 1, 2022 and May 21, 2024; the fee schedules of October 2024, November 2025
+          and July 2026; the city&rsquo;s 2023 Municipal Wastewater Planning Program report to the state
+          (average user charge $546.32 a year). Payments and billing: the city&rsquo;s ClearGov budget
+          data, sewer fund account 4581 &ldquo;TSSD Services&rdquo; and accounts 35200 and 35211.
+        </p>
+      </section>
+
+      <!-- ================================================================ -->
       <section id="utah" aria-labelledby="utah-h">
-        <h2 id="utah-h">How do our rates compare to neighboring cities?</h2>
+        <details class="sw-fold">
+          <summary><h2 id="utah-h">All Utah County cities</h2><span class="sw-hint">16 cities, including the north-county cities the Timpanogos district treats</span></summary>
+          <div class="sw-in">
         <p>
           Sixteen cities, ranked by the monthly bill for a home with a 5,000-gallon winter average, the
           figure Eagle Mountain staff used for a typical household. Each city&rsquo;s name links to its
@@ -268,7 +465,7 @@
           District (until June 2026 the Timpanogos Special Service District) for treatment, and some show the district&rsquo;s charge as its own line; those lines
           are added in.
         </p>
-        <p class="sw-note">These compare Eagle Mountain&rsquo;s proposed 2027 bill with other cities&rsquo; current rates, all at 5,000 gallons. <a href="#caveats">What to know when comparing</a>.</p>
+        
         <figure class="sw-chart">
           <figcaption>Monthly sewer bill at 5,000 gallons, Utah County. Eagle Mountain&rsquo;s proposed July 2027 bills are set against other cities&rsquo; current rates, not their 2027 rates.</figcaption>
           <ol>
@@ -333,57 +530,6 @@
           <a href="https://www.utah.gov/pmn/files/1417095.pdf" rel="noopener">April 14, 2026 agenda</a>.
           Orem&rsquo;s figures are the rates proposed in its tentative FY2026&ndash;27 budget; its FY2027
           comparison sheet prices Orem at those rates.
-        </p>
-      </section>
-
-      <!-- ================================================================ -->
-      <section id="ownplant" aria-labelledby="ownplant-h">
-        <details class="sw-fold">
-          <summary><h2 id="ownplant-h">What do cities with their own plants charge?</h2><span class="sw-hint">Nine city-run systems elsewhere in Utah, the closest match to Eagle Mountain&rsquo;s own plant</span></summary>
-          <div class="sw-in">
-        <p>
-          Most of Utah County&rsquo;s fast-growing north end pays the Timpanogos district to treat its
-          sewage. The closer comparison for Eagle Mountain&rsquo;s south side is a city that owns and runs
-          its own plant. In Utah County those are Payson ($62.02), Salem ($55.56), Santaquin ($51.90),
-          Spanish Fork ($49.45), Orem ($40.50) and Springville ($37.73), all in the table above. Provo also
-          runs its own plant. Below are nine city-run systems elsewhere in Utah, at the same 5,000 gallons.
-        </p>
-        <div class="v2-tablewrap">
-          <table class="v2-table sw-table">
-            <caption>Residential sewer, monthly, for cities that own and run their treatment plant. Bill at 5,000 gallons. Tooele bills per 100 cubic feet; its rate is converted at 748 gallons.</caption>
-            <thead><tr><th scope="col">City</th><th scope="col">Bill at 5,000 gal</th><th scope="col" class="num">Base</th><th scope="col" class="num">Per 1,000 gal</th><th scope="col">Usage measured on</th></tr></thead>
-            <tbody>
-              <tr><th scope="row"><a href="https://www.utah.gov/pmn/files/1415101.pdf" rel="noopener">Grantsville</a><span class="sw-note">Tooele County. Building a new plant.</span><span class="sw-yr">FY2026&ndash;27, Ord. 2026-12</span></th><td class="sw-billcell"><span class="sw-bill">$67.80</span><span class="sw-bar" style="--w:75.3%"></span></td><td class="num" data-l="Base">$40.00</td><td class="num" data-l="Per 1,000 gal">$5.56</td><td data-l="Measured on">Winter average</td></tr>
-              <tr><th scope="row"><a href="https://mccmeetingspublic.blob.core.usgovcloudapi.net/hyrumut-meet-ec75befe8f754d878439ad657ee28f87/ITEM-Attachment-001-df721c14e5434f559fd8036a92f5e033.pdf" rel="noopener">Hyrum</a><span class="sw-note">Cache County</span><span class="sw-yr">Nov 2025</span></th><td class="sw-billcell"><span class="sw-bill">$50.00</span><span class="sw-bar" style="--w:55.6%"></span></td><td class="num" data-l="Base">$50.00 flat</td><td class="num" data-l="Per 1,000 gal">none</td><td data-l="Measured on">Flat</td></tr>
-              <tr><th scope="row"><a href="https://files.tooelecity.gov/Documents/FeeSchedules/Utility%20Fee%20Schedule%20(05-22-2026).pdf" rel="noopener">Tooele</a><span class="sw-note">Tooele County</span><span class="sw-yr">May 2026</span></th><td class="sw-billcell"><span class="sw-bill">$36.88</span><span class="sw-bar" style="--w:41.0%"></span></td><td class="num" data-l="Base">$12.68</td><td class="num" data-l="Per 1,000 gal">$4.84</td><td data-l="Measured on">Winter average</td></tr>
-              <tr><th scope="row"><a href="https://www.loganutah.gov/departments/utilbill/Summary%20Rate%20Schedule%2010.1.26.pdf" rel="noopener">Logan</a><span class="sw-note">Cache County. Regional plant also treats six nearby cities. Plus a 6% franchise fee.</span><span class="sw-yr">Oct 2026</span></th><td class="sw-billcell"><span class="sw-bill">$36.51</span><span class="sw-bar" style="--w:40.6%"></span></td><td class="num" data-l="Base">$36.51 flat</td><td class="num" data-l="Per 1,000 gal">none</td><td data-l="Measured on">Flat</td></tr>
-              <tr><th scope="row"><a href="https://www.utah.gov/pmn/files/1416501.pdf" rel="noopener">Brigham City</a><span class="sw-note">Box Elder County. $2 per 1,000 gallons above a threshold the schedule does not state.</span><span class="sw-yr">2026 fee schedule</span></th><td class="sw-billcell"><span class="sw-bill">$35.00</span><span class="sw-bar" style="--w:38.9%"></span></td><td class="num" data-l="Base">$35.00</td><td class="num" data-l="Per 1,000 gal">see note</td><td data-l="Measured on">Flat</td></tr>
-              <tr><th scope="row"><a href="https://www.utah.gov/pmn/files/1494509.pdf" rel="noopener">Tremonton</a><span class="sw-note">Box Elder County. Treatment $28.30 plus collection $5.50.</span><span class="sw-yr">Schedule in Res. 26-60, 6 Oct 2026 agenda</span></th><td class="sw-billcell"><span class="sw-bill">$33.80</span><span class="sw-bar" style="--w:37.6%"></span></td><td class="num" data-l="Base">$33.80 flat</td><td class="num" data-l="Per 1,000 gal">none</td><td data-l="Measured on">Flat</td></tr>
-              <tr><th scope="row"><a href="https://sgcityutah.gov/Documents/Departments/Budget/2027%20Budget%20Files/2026.07.16%20%20Adopted%20FY27%20Master%20Fee%20Schedule.pdf" rel="noopener">St. George</a><span class="sw-note">Washington County. Local $7.70 plus regional plant $16.15.</span><span class="sw-yr">FY2026&ndash;27</span></th><td class="sw-billcell"><span class="sw-bill">$23.85</span><span class="sw-bar" style="--w:26.5%"></span></td><td class="num" data-l="Base">$23.85 flat</td><td class="num" data-l="Per 1,000 gal">none</td><td data-l="Measured on">Flat</td></tr>
-              <tr><th scope="row"><a href="https://cedarcityut.gov/DocumentCenter/View/8336/Citywide-Consolidated-Fee-Schedule---Sept-2026?bidId=" rel="noopener">Cedar City</a><span class="sw-note">Iron County</span><span class="sw-yr">Sep 2026</span></th><td class="sw-billcell"><span class="sw-bill">$23.00</span><span class="sw-bar" style="--w:25.6%"></span></td><td class="num" data-l="Base">$23.00 flat</td><td class="num" data-l="Per 1,000 gal">none</td><td data-l="Measured on">Flat</td></tr>
-              <tr><th scope="row"><a href="https://www.nephi.utah.gov/DocumentCenter/View/4312/Fee-Schedule-Report-PDF-11-17-26" rel="noopener">Nephi</a><span class="sw-note">Juab County</span><span class="sw-yr">Nov 2026</span></th><td class="sw-billcell"><span class="sw-bill">$15.10</span><span class="sw-bar" style="--w:16.8%"></span></td><td class="num" data-l="Base">$15.10 flat</td><td class="num" data-l="Per 1,000 gal">none</td><td data-l="Measured on">Flat</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <p>
-          <strong>Grantsville is the nearest match.</strong> It is building a new treatment plant, budgeted
-          at $48.4 million, paid for with a $16 million state loan and a planned $25.2 million bond. Its rate
-          study, adopted on April 1, 2026, aims for the same $1.25-per-$1 cushion on loan payments (debt service coverage ratio) that Eagle
-          Mountain&rsquo;s bond requires, plus 180 days of cash. The typical Grantsville bill rose 33% in
-          FY2025&ndash;26 and about 30% in FY2026&ndash;27, when the city switched from a flat $53.60 to a
-          base and usage rate; a further 20% is scheduled for FY2027&ndash;28.
-        </p>
-        <p>
-          Most city-run systems on this list charge homes one flat monthly amount. Only Tooele and
-          Grantsville bill homes on winter water use, as Eagle Mountain does.
-        </p>
-        <p class="v2-src">
-          Sources: each city&rsquo;s fee schedule, rate resolution or ordinance, linked in its row, read and
-          checked on December 3, 2026. Plant ownership: state discharge permits for Payson, Provo, Salem and
-          Brigham City; Spanish Fork and Mapleton&rsquo;s interlocal agreement (Spanish Fork owns 73.6% of
-          the plant, Mapleton 26.4%); Springville&rsquo;s and Santaquin&rsquo;s own plans; Logan&rsquo;s
-          wastewater page; Cedar City&rsquo;s state permit; Nephi&rsquo;s Sanitary Sewer Management Plan.
-          Grantsville figures are from Ordinance 2026-12 and its rate study.
         </p>
           </div>
         </details>
@@ -741,108 +887,6 @@
       </section>
 
       <!-- ================================================================ -->
-      <section id="tssd" aria-labelledby="tssd-h">
-        <details class="sw-fold">
-          <summary><h2 id="tssd-h">How have sewer treatment costs changed?</h2><span class="sw-hint">What the Timpanogos district charges, and what the city has paid it</span></summary>
-          <div class="sw-in">
-        <p>
-          Some residents say the Timpanogos district keeps raising what it charges Eagle Mountain while
-          the city holds its own sewer rate flat. The district has raised its rate three times since 2024, by 40%, 15% and 15%. The
-          city has raised its rate too, by less, and in 2022 it folded the district&rsquo;s charge into one
-          rate, so north-area bills stopped listing it as a separate line.
-        </p>
-        <h3>The district&rsquo;s rate</h3>
-        <p>
-          The district bills each city by the gallon, with an added charge for how much treatment the wastewater needs. It held
-          its rate from 2014 through 2023, then raised it 40% in January 2024, 15% in 2025 and 15% in 2026,
-          to $5.69 per 1,000 gallons. Its board took public comment on November 20, 2025 on a further 15%,
-          to $6.54 from January 2027. We found no record of the final vote. At $6.54, the district would
-          charge more than twice its 2023 rate.
-        </p>
-        <h3>The city&rsquo;s rate</h3>
-        <p>
-          Until 2022, north-area homes paid a separate &ldquo;Treatment Fee (TSSD)&rdquo; of $25.89 a month
-          on top of the city&rsquo;s $15.25, and the city raised that line when the district raised its
-          rate. &ldquo;When TSSD raises the rate, the city needs to raise its rate in order to collect the
-          increased amount and pass it on to TSSD,&rdquo; the city recorder told the Daily Herald in 2014.
-          In March 2022 the council replaced the three area rates with one rate of $45.75 for everyone,
-          rising 2.5% a year. In July 2024 it switched to a base charge plus a charge on winter water use,
-          kept the 2.5% yearly increase, and set a 5,000-gallon home&rsquo;s bill at $57.27. That home pays
-          $60.18 now.
-        </p>
-        <div class="v2-tablewrap">
-          <table class="v2-table sw-table">
-            <caption>One north-area home using 5,000 gallons a month. &ldquo;District charge&rdquo; is the district&rsquo;s rate times 5,000 gallons. &ldquo;Left for the city&rdquo; is the bill minus that charge, the money that pays for the city&rsquo;s pipes, plant and debt. The district sets its rate each January and the city in July. We worked the district&rsquo;s 2022 and 2024 rates back from its published 2025 rate and its stated increases.</caption>
-            <thead><tr><th scope="col">Year</th><th scope="col" class="num">District rate, per 1,000 gal</th><th scope="col" class="num">District charge for this home</th><th scope="col" class="num">Eagle Mountain bill</th><th scope="col" class="num">Left for the city</th></tr></thead>
-            <tbody>
-              <tr><th scope="row">2022</th><td class="num" data-l="District rate, per 1,000 gal">$3.07</td><td class="num" data-l="District charge for this home">$15.35</td><td class="num" data-l="Eagle Mountain bill">$45.75</td><td class="num" data-l="Left for the city">$30.40</td></tr>
-              <tr><th scope="row">2024</th><td class="num" data-l="District rate, per 1,000 gal">$4.30 from January</td><td class="num" data-l="District charge for this home">$21.50</td><td class="num" data-l="Eagle Mountain bill">$57.27 from July</td><td class="num" data-l="Left for the city">$35.77</td></tr>
-              <tr><th scope="row">2025</th><td class="num" data-l="District rate, per 1,000 gal">$4.95</td><td class="num" data-l="District charge for this home">$24.75</td><td class="num" data-l="Eagle Mountain bill">$58.69</td><td class="num" data-l="Left for the city">$33.94</td></tr>
-              <tr class="sw-em"><th scope="row">2026</th><td class="num" data-l="District rate, per 1,000 gal">$5.69</td><td class="num" data-l="District charge for this home">$28.45</td><td class="num" data-l="Eagle Mountain bill">$60.18</td><td class="num" data-l="Left for the city">$31.73</td></tr>
-              <tr><th scope="row">2027, proposed</th><td class="num" data-l="District rate, per 1,000 gal">$6.54</td><td class="num" data-l="District charge for this home">$32.70</td><td class="num" data-l="Eagle Mountain bill">$85.32 (option one)</td><td class="num" data-l="Left for the city">$52.62</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <p>
-          Between 2022 and 2026 the district&rsquo;s charge for this home rose $13.10 a month and the
-          city&rsquo;s bill rose $14.43. The district&rsquo;s increases took $13.10 of the city&rsquo;s
-          $14.43, and the amount left for the city&rsquo;s own costs went from $30.40 to $31.73. The 2023
-          row is left out: the district held its rate that year, and the city&rsquo;s only change was its
-          scheduled 2.5%. The district bills the city on total flow and waste strength, not per home, so
-          the district column is an estimate. It applies to the north area, whose sewage goes to the
-          district; south and west homes pay the same city rate for the city&rsquo;s own plant.
-        </p>
-        <h3>The city&rsquo;s payments to the district</h3>
-        <p>
-          The city paid the district $1.74 million in FY2022&ndash;23 and $3.23 million in FY2024&ndash;25,
-          and budgeted $4.78 million for FY2025&ndash;26. Growth drove part of that rise: the north area
-          sent the district 1.28 million gallons a day in 2022 and a projected 2.23 million in 2024. The
-          district&rsquo;s rate drove the rest. On May 21, 2024, presenting the sewer rate study, city staff
-          told the council the district&rsquo;s increases would add $67,114.53 a month to the city&rsquo;s
-          costs. Payments to the district took 22% of the city&rsquo;s sewer billing in FY2022&ndash;23 and
-          take a budgeted 39% in FY2025&ndash;26.
-        </p>
-        <div class="v2-tablewrap">
-          <table class="v2-table sw-table">
-            <caption>Eagle Mountain&rsquo;s payments to the Timpanogos district. Payments run on city fiscal years (July to June) and show actual spending except where marked budget. Flow shows the district&rsquo;s calendar-year average for Eagle Mountain.</caption>
-            <thead><tr><th scope="col">Fiscal year</th><th scope="col">Paid to TSSD</th><th scope="col">Share of city sewer billing</th><th scope="col">City flow to TSSD, calendar year</th></tr></thead>
-            <tbody>
-              <tr><th scope="row">FY2018&ndash;19</th><td data-l="Paid to TSSD">$1.16M</td><td data-l="Share of city sewer billing">27%</td><td data-l="City flow to TSSD, calendar year">1.10 million gal a day</td></tr>
-              <tr><th scope="row">FY2019&ndash;20</th><td data-l="Paid to TSSD">$1.18M</td><td data-l="Share of city sewer billing">25%</td><td data-l="City flow to TSSD, calendar year">1.12</td></tr>
-              <tr><th scope="row">FY2020&ndash;21</th><td data-l="Paid to TSSD">$1.34M</td><td data-l="Share of city sewer billing">23%</td><td data-l="City flow to TSSD, calendar year">1.26</td></tr>
-              <tr><th scope="row">FY2021&ndash;22</th><td data-l="Paid to TSSD">$1.25M</td><td data-l="Share of city sewer billing">19%</td><td data-l="City flow to TSSD, calendar year">1.28</td></tr>
-              <tr><th scope="row">FY2022&ndash;23</th><td data-l="Paid to TSSD">$1.74M</td><td data-l="Share of city sewer billing">22%</td><td data-l="City flow to TSSD, calendar year">1.85</td></tr>
-              <tr><th scope="row">FY2023&ndash;24</th><td data-l="Paid to TSSD">$2.70M</td><td data-l="Share of city sewer billing">31%</td><td data-l="City flow to TSSD, calendar year">2.23 (district projection)</td></tr>
-              <tr><th scope="row">FY2024&ndash;25</th><td data-l="Paid to TSSD">$3.23M</td><td data-l="Share of city sewer billing">29%</td><td data-l="City flow to TSSD, calendar year">not yet published</td></tr>
-              <tr><th scope="row">FY2025&ndash;26 budget</th><td data-l="Paid to TSSD">$4.78M</td><td data-l="Share of city sewer billing">39% of budgeted billing</td><td data-l="City flow to TSSD, calendar year">not yet published</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <p>
-          At the December 1 workshop, staff tied the proposed increase to the city&rsquo;s plant expansion
-          and its $230 million bond, and did not mention the district.
-        </p>
-        <p class="v2-src">
-          Sources: the district&rsquo;s rate hearing notice,
-          <a href="https://www.utah.gov/pmn/files/1338873.pdf" rel="noopener">November 20, 2025</a>
-          ($4.95, $5.69 and $6.54);
-          <a href="https://timpssd.gov/vertical/sites/%7B44A246F8-BFA3-47B4-AB17-F26763081E82%7D/uploads/20250520-impanogos_Special_Service_District_Budget_Document_2024-2025.pdf" rel="noopener">its 2024&ndash;2025 budget document</a>
-          (the 40% and 15% increases, and flow by city);
-          <a href="https://lehifreepress.com/2025/12/18/lehis-tssd-sewer-rates-to-increase-over-100-by-2027/" rel="noopener">Lehi Free Press, December 18, 2025</a>
-          (first change since 2014);
-          <a href="https://www.heraldextra.com/news/2014/jul/13/timpanogos-special-service-district-raises-rate-most-cities-pass-hike-on-to-residents/" rel="noopener">Daily Herald, July 13, 2014</a>.
-          City rates: the
-          <a href="https://web.archive.org/web/20210809230050/https://eaglemountaincity.com/wp-content/uploads/2021/07/Consolidated-Fee-Schedule-Current.pdf" rel="noopener">July 2021 fee schedule</a>;
-          council minutes of March 1, 2022 and May 21, 2024; the fee schedules of October 2024, November 2025
-          and July 2026; the city&rsquo;s 2023 Municipal Wastewater Planning Program report to the state
-          (average user charge $546.32 a year). Payments and billing: the city&rsquo;s ClearGov budget
-          data, sewer fund account 4581 &ldquo;TSSD Services&rdquo; and accounts 35200 and 35211.
-        </p>
-          </div>
-        </details>
-      </section>
-
-      <!-- ================================================================ -->
       <section id="method" aria-labelledby="method-h">
         <details class="sw-fold">
           <summary><h2 id="method-h">Sources and method</h2><span class="sw-hint">Where every figure comes from, and how to send a correction</span></summary>
@@ -862,6 +906,7 @@
           </div>
         </details>
       </section>
+
 
 
     </main>
