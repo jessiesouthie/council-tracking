@@ -1,0 +1,42 @@
+{
+ "F": {
+  "name": "Evan Berrett",
+  "basis": "Voice match. This label's audio scores 0.89 cosine similarity against the voiceprint for Evan Berrett, built from 19 sampled turns across 2 other meetings, versus 0.35 for the next-closest person, Scott Hazard. Sampled from 14 turns spread through this meeting. This is an acoustic match only \u2014 nothing said in the transcript was read to reach it.",
+  "method": "voiceprint",
+  "confidence": 0.894,
+  "runner_up": {
+   "name": "Scott Hazard",
+   "similarity": 0.346
+  }
+ },
+ "G": {
+  "name": "Marcus Draper",
+  "basis": "Voice match. This label's audio scores 0.93 cosine similarity against the voiceprint for Marcus Draper, built from 23 sampled turns across 3 other meetings, versus 0.29 for the next-closest person, John Magnus. Sampled from 14 turns spread through this meeting. This is an acoustic match only \u2014 nothing said in the transcript was read to reach it.",
+  "method": "voiceprint",
+  "confidence": 0.933,
+  "runner_up": {
+   "name": "John Magnus",
+   "similarity": 0.292
+  }
+ },
+ "J": {
+  "name": "Rob Hobbs",
+  "basis": "Voice match. This label's audio scores 0.87 cosine similarity against the voiceprint for Rob Hobbs, built from 13 sampled turns across 2 other meetings, versus 0.46 for the next-closest person, Taylor Keyes. Sampled from 4 turns spread through this meeting. This is an acoustic match only \u2014 nothing said in the transcript was read to reach it.",
+  "method": "voiceprint",
+  "confidence": 0.866,
+  "runner_up": {
+   "name": "Taylor Keyes",
+   "similarity": 0.461
+  }
+ },
+ "L": {
+  "name": "Brandon Larsen",
+  "basis": "Voice match. This label's audio scores 0.92 cosine similarity against the voiceprint for Brandon Larsen, built from 27 sampled turns across 3 other meetings, versus 0.31 for the next-closest person, Zac Huish. Sampled from 14 turns spread through this meeting. This is an acoustic match only \u2014 nothing said in the transcript was read to reach it.",
+  "method": "voiceprint",
+  "confidence": 0.919,
+  "runner_up": {
+   "name": "Zac Huish",
+   "similarity": 0.313
+  }
+ }
+}

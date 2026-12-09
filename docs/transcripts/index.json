@@ -341,6 +341,19 @@
   ],
   "planning-commission": [
     {
+      "id": 681,
+      "date": "2026-12-08",
+      "stem": "2026-12-08__681",
+      "title": "Planning Commission Meeting",
+      "summary_file": "transcripts/planning-commission/2026-12-08__681.summary.md",
+      "text_file": "transcripts/planning-commission/2026-12-08__681.txt",
+      "speakers_file": "transcripts/planning-commission/2026-12-08__681.speakers.json",
+      "diarized": true,
+      "media_url": "https://eaglemountainut.portal.civicclerk.com/event/681/media",
+      "duration": "2h 24m",
+      "words": 22759
+    },
+    {
       "id": 680,
       "date": "2026-11-10",
       "stem": "2026-11-10__680",
